@@ -1,0 +1,85 @@
+{
+	"type": "origins:active_self",
+	"key": {
+		"key": "key.origins.primary_active",
+		"continuous": true
+	},
+	"cooldown": 5,
+	"condition": {
+		"type": "origins:food_level",
+		"comparison": ">",
+		"compare_to": 0
+	},
+	"entity_action": {
+		"type": "origins:raycast",
+		"distance": 5,
+		"block": true,
+		"entity": false,
+		"block_action": {
+			"type": "origins:if_else",
+			"condition": {
+				"type": "origins:all_of",
+				"conditions": [
+					{
+						"type": "origins:in_tag",
+						"tag": "minecraft:dirt"
+					},
+					{
+						"type": "origins:block",
+						"block": "minecraft:mycelium",
+						"inverted": true
+					}
+				]
+			},
+			"if_action": {
+				"type": "origins:and",
+				"actions": [
+					{
+						"type": "origins:set_block",
+						"block": "minecraft:mycelium"
+					}
+				]
+			}
+		},
+		"hit_action": {
+			"type": "origins:and",
+			"actions": [
+				{
+					"type": "origins:swing_hand"
+				},
+				{
+					"type": "origins:exhaust",
+					"amount": 2
+				}
+			]
+		}
+	},
+	"name": {
+		"translate": "power.nugies_smp_tweaks.moobloom.infestation.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:bloom_gradient"
+		]
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/badge/active.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.moobloom.infestation.keybind",
+				"with": [
+					{
+						"keybind": "key.origins.primary_active",
+						"color": "aqua"
+					}
+				]
+			}
+		},
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/hunger.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.moobloom.infestation.details"
+			}
+		}
+	]
+}

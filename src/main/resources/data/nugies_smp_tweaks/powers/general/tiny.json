@@ -1,0 +1,29 @@
+{
+	"type": "origins:attribute",
+	"modifiers": [
+		{
+			"id": "*:*",
+			"attribute": "minecraft:generic.scale",
+			"operation": "add_multiplied_total",
+			"amount": -0.5
+		},
+		{
+			"id": "*:*",
+			"attribute": "minecraft:player.block_interaction_range",
+			"operation": "add_multiplied_total",
+			"amount": -0.1465
+		},
+		{
+			"id": "*:*",
+			"attribute": "minecraft:player.entity_interaction_range",
+			"operation": "add_multiplied_total",
+			"amount": -0.1465
+		},
+		{
+			"id": "*:*",
+			"attribute": "minecraft:generic.step_height",
+			"operation": "add_multiplied_total",
+			"amount": -0.5
+		}
+	]
+}

@@ -1,0 +1,168 @@
+{
+	"type": "origins:multiple",
+	"burrow": {
+		"type": "nugies_smp_tweaks:burrow",
+		"key": {
+			"key": "key.origins.secondary_active"
+		},
+		"burrowable_blocks": "nugies_smp_tweaks:burrowable",
+		"sculk_blocks": "nugies_smp_tweaks:sculk_burrowable",
+		"hud_render": {
+			"should_render": true,
+			"sprite_location": "origins:textures/gui/resource_bar.png",
+			"bar_index": 2
+		}
+	},
+	"invisible": {
+		"type": "origins:invisibility",
+		"render_armor": false,
+		"render_outline": false,
+		"condition": {
+			"type": "origins:power_active",
+			"power": "*:*_burrow"
+		}
+	},
+	"no_items": {
+		"type": "origins:prevent_item_use",
+		"condition": {
+			"type": "origins:power_active",
+			"power": "*:*_burrow"
+		}
+	},
+	"no_damage": {
+		"type": "origins:modify_damage_dealt",
+		"condition": {
+			"type": "nugies_smp_tweaks:burrow_combat_locked"
+		},
+		"modifier": {
+			"operation": "set_total",
+			"amount": 0
+		}
+	},
+	"sculk_climb": {
+		"type": "origins:climbing",
+		"condition": {
+			"type": "origins:all_of",
+			"conditions": [
+				{
+					"type": "nugies_smp_tweaks:burrow_on_sculk"
+				},
+				{
+					"type": "origins:any_of",
+					"conditions": [
+						{
+							"type": "origins:all_of",
+							"conditions": [
+								{
+									"type": "origins:sneaking",
+									"inverted": true
+								},
+								{
+									"type": "origins:collided_horizontally"
+								}
+							]
+						},
+						{
+							"type": "origins:all_of",
+							"conditions": [
+								{
+									"type": "origins:sneaking"
+								},
+								{
+									"type": "origins:any_of",
+									"conditions": [
+										{
+											"type": "origins:block_collision",
+											"offset_x": 0.01,
+											"offset_z": 0.01
+										},
+										{
+											"type": "origins:block_collision",
+											"offset_x": -0.01,
+											"offset_z": -0.01
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	},
+	"trail_pop": {
+		"type": "origins:particle",
+		"condition": {
+			"type": "origins:power_active",
+			"power": "*:*_burrow"
+		},
+		"particle": "minecraft:sculk_charge_pop",
+		"frequency": 2,
+		"count": 2,
+		"offset_y": 0.1,
+		"spread": {
+			"x": 0.35,
+			"y": 0.08,
+			"z": 0.35
+		},
+		"speed": 0.02,
+		"visible_in_first_person": false,
+		"visible_while_invisible": true
+	},
+	"trail_soul": {
+		"type": "origins:particle",
+		"condition": {
+			"type": "nugies_smp_tweaks:burrow_on_sculk"
+		},
+		"particle": "minecraft:sculk_soul",
+		"frequency": 6,
+		"count": 1,
+		"offset_y": 0.15,
+		"spread": {
+			"x": 0.3,
+			"y": 0.1,
+			"z": 0.3
+		},
+		"speed": 0.02,
+		"visible_in_first_person": false,
+		"visible_while_invisible": true
+	},
+	"name": {
+		"translate": "power.nugies_smp_tweaks.warden.sculk_dive.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:sculk_gradient"
+		]
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/badge/active.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.warden.sculk_dive.keybind",
+				"with": [
+					{
+						"keybind": "key.origins.secondary_active",
+						"color": "aqua"
+					}
+				]
+			}
+		},
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/speed.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.warden.sculk_dive.sculk",
+				"mod_assembler:effects": [
+					"nugies_smp_tweaks:sculk_gradient"
+				]
+			}
+		},
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/weakness.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.warden.sculk_dive.drawback"
+			}
+		}
+	]
+}

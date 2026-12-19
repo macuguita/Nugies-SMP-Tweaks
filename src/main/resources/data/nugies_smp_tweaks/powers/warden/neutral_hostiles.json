@@ -1,0 +1,9 @@
+{
+	"type": "nugies_smp_tweaks:prevent_mob_target",
+	"bientity_condition": {
+		"type": "origins:actor_condition",
+		"condition": {
+			"type": "nugies_smp_tweaks:hostile"
+		}
+	}
+}

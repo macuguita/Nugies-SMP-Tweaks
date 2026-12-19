@@ -1,0 +1,39 @@
+{
+	"type": "origins:action_over_time",
+	"interval": 200,
+	"condition": {
+		"type": "origins:all_of",
+		"conditions": [
+			{
+				"type": "origins:in_thunderstorm"
+			},
+			{
+				"type": "origins:exposed_to_sky"
+			}
+		]
+	},
+	"entity_action": {
+		"type": "origins:chance",
+		"chance": 0.1,
+		"action": {
+			"type": "origins:spawn_entity",
+			"entity_type": "minecraft:lightning_bolt"
+		}
+	},
+	"name": {
+		"translate": "power.nugies_smp_tweaks.copper_golem.lightning_rod.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:electric_gradient",
+			"nugies_smp_tweaks:jolt"
+		]
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/badge/info.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.copper_golem.lightning_rod.details"
+			}
+		}
+	]
+}

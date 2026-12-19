@@ -1,0 +1,17 @@
+{
+	"type": "nugies_smp_tweaks:prevent_mob_target",
+	"bientity_condition": {
+		"type": "origins:distance",
+		"comparison": ">=",
+		"compare_to": 7
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/invisibility.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.firefly.hard_to_see.details"
+			}
+		}
+	]
+}

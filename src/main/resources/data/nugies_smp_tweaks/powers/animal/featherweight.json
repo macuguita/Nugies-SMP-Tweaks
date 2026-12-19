@@ -1,0 +1,29 @@
+{
+	"name": {
+		"translate": "power.nugies_smp_tweaks.animal.featherweight.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:float_gentle"
+		]
+	},
+	"type": "origins:stacking_status_effect",
+	"min_stacks": 1,
+	"max_stacks": 1,
+	"duration_per_stack": 200,
+	"tick_rate": 10,
+	"effect": {
+		"id": "minecraft:slow_falling",
+		"duration": 100,
+		"amplifier": 0,
+		"show_particles": false,
+		"show_icon": false
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/slow_falling.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.animal.featherweight.details"
+			}
+		}
+	]
+}

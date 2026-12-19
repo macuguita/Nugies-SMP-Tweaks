@@ -1,0 +1,23 @@
+{
+	"name": {
+		"translate": "origin.nugies_smp_tweaks.piglin.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:gold_gradient"
+		]
+	},
+	"powers": [
+		"nugies_smp_tweaks:piglin/golden_boost",
+		"nugies_smp_tweaks:piglin/crossbow_master",
+		"nugies_smp_tweaks:piglin/neutrality",
+		"origins:nether_spawn",
+		"nugies_smp_tweaks:general/homesick",
+		"nugies_smp_tweaks:piglin/golden_gluttony",
+		"nugies_smp_tweaks:general/fragile",
+		"nugies_smp_tweaks:piglin/soul_spooked"
+	],
+	"icon": {
+		"id": "minecraft:golden_sword"
+	},
+	"order": 12,
+	"impact": 2
+}

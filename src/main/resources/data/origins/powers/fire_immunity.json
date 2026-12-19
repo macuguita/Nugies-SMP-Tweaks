@@ -1,0 +1,13 @@
+{
+	"loading_priority": 1,
+	"name": {
+		"translate": "power.origins.fire_immunity.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:flame_gradient"
+		]
+	},
+	"type": "origins:invulnerability",
+	"damage_condition": {
+		"type": "origins:fire"
+	}
+}

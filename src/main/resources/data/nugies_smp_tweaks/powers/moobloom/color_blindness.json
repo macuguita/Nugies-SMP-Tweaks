@@ -1,0 +1,5 @@
+{
+	"type": "origins:shader",
+	"shader": "nugies_smp_tweaks:shaders/post/red_green.json",
+	"toggleable": false
+}

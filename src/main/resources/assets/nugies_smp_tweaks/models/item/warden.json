@@ -1,0 +1,67 @@
+{
+	"parent": "minecraft:block/block",
+	"textures": {
+		"warden": "minecraft:entity/warden/warden",
+		"particle": "minecraft:entity/warden/warden"
+	},
+	"elements": [
+		{
+			"name": "head",
+			"from": [4, 3.25, 5.5],
+			"to": [12, 11.25, 10.5],
+			"faces": {
+				"north": {"uv": [1.25, 5.25, 3.25, 7.25], "texture": "#warden"},
+				"east": {"uv": [0, 5.25, 1.25, 7.25], "texture": "#warden"},
+				"south": {"uv": [4.5, 5.25, 6.5, 7.25], "texture": "#warden"},
+				"west": {"uv": [3.25, 5.25, 4.5, 7.25], "texture": "#warden"},
+				"up": {"uv": [1.25, 4, 3.25, 5.25], "rotation": 180, "texture": "#warden"},
+				"down": {"uv": [5.25, 4, 3.25, 5.25], "texture": "#warden"}
+			}
+		},
+		{
+			"name": "right_tendril",
+			"from": [12, 7.75, 8],
+			"to": [20, 15.75, 8],
+			"faces": {
+				"north": {"uv": [6.5, 4, 8.5, 6], "texture": "#warden"},
+				"south": {"uv": [8.5, 4, 6.5, 6], "texture": "#warden"}
+			}
+		},
+		{
+			"name": "left_tendril",
+			"from": [-4, 7.75, 8],
+			"to": [4, 15.75, 8],
+			"faces": {
+				"north": {"uv": [7.25, 0, 9.25, 2], "texture": "#warden"},
+				"south": {"uv": [9.25, 0, 7.25, 2], "texture": "#warden"}
+			}
+		}
+	],
+	"display": {
+		"gui": {
+			"rotation": [30, 225, 0],
+			"translation": [0, 0, 0],
+			"scale": [0.88, 0.88, 0.88]
+		},
+		"fixed": {
+			"rotation": [0, 180, 0],
+			"translation": [0, 0, 0],
+			"scale": [0.75, 0.75, 0.75]
+		},
+		"ground": {
+			"rotation": [0, 0, 0],
+			"translation": [0, 2, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"thirdperson_righthand": {
+			"rotation": [45, 225, 0],
+			"translation": [0, 2.5, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 225, 0],
+			"translation": [0, 1.5, 0],
+			"scale": [0.5, 0.5, 0.5]
+		}
+	}
+}

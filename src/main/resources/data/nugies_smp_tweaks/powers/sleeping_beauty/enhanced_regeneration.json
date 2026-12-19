@@ -1,0 +1,22 @@
+{
+	"type": "origins:modify_healing",
+	"modifier": {
+		"operation": "multiply_base_multiplicative",
+		"amount": 0.5
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/regeneration.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.sleeping_beauty.enhanced_regeneration.detail_0"
+			}
+		}
+	],
+	"name": {
+		"translate": "power.nugies_smp_tweaks.sleeping_beauty.enhanced_regeneration.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:dream_gradient"
+		]
+	}
+}

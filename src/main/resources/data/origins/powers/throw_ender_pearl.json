@@ -1,0 +1,38 @@
+{
+	"loading_priority": 1,
+	"name": {
+		"translate": "power.origins.throw_ender_pearl.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:ender_gradient"
+		]
+	},
+	"type": "origins:fire_projectile",
+	"cooldown": 30,
+	"hud_render": {
+		"sprite_location": "origins:textures/gui/resource_bar.png",
+		"bar_index": 6
+	},
+	"entity_type": "origins:enderian_pearl",
+	"sound": "minecraft:entity.ender_pearl.throw",
+	"speed": 1.5,
+	"divergence": 1,
+	"key": {
+		"key": "key.origins.primary_active",
+		"continuous": false
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/badge/active.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.origins.throw_ender_pearl.keybind",
+				"with": [
+					{
+						"keybind": "key.origins.primary_active",
+						"color": "aqua"
+					}
+				]
+			}
+		}
+	]
+}

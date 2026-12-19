@@ -1,0 +1,23 @@
+{
+	"name": {
+		"translate": "origin.nugies_smp_tweaks.grasshopper.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:meadow_gradient",
+			"nugies_smp_tweaks:float_gentle"
+		]
+	},
+	"powers": [
+		"nugies_smp_tweaks:animal/quarter_size",
+		"nugies_smp_tweaks:animal/higher_motion",
+		"nugies_smp_tweaks:animal/vegetarian",
+		"nugies_smp_tweaks:animal/five_hearts"
+	],
+	"icon": {
+		"id": "minecraft:magenta_dye",
+		"components": {
+			"minecraft:custom_model_data": 1317
+		}
+	},
+	"order": 19,
+	"impact": 3
+}

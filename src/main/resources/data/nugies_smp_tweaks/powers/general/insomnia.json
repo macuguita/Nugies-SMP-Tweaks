@@ -1,0 +1,14 @@
+{
+	"type": "origins:prevent_sleep",
+	"message": "text.nugies_smp_tweaks.cannot_sleep",
+	"set_spawn_point": true,
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/badge/info.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.general.insomnia.details"
+			}
+		}
+	]
+}

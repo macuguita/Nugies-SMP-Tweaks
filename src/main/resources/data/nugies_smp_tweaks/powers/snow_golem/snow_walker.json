@@ -1,0 +1,11 @@
+{
+	"type": "origins:multiple",
+	"walk": {
+		"type": "origins:modify_type_tag",
+		"tag": "minecraft:powder_snow_walkable_mobs"
+	},
+	"warm": {
+		"type": "origins:modify_type_tag",
+		"tag": "minecraft:freeze_immune_entity_types"
+	}
+}

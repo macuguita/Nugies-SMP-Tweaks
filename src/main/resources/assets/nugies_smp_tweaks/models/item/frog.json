@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "nugies_smp_tweaks:item/frog"
+	}
+}

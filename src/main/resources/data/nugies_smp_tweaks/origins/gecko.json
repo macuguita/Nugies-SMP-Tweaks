@@ -1,0 +1,22 @@
+{
+	"name": {
+		"translate": "origin.nugies_smp_tweaks.gecko.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:pond_gradient",
+			"mod_assembler:fade"
+		]
+	},
+	"powers": [
+		"nugies_smp_tweaks:animal/half_size",
+		"nugies_smp_tweaks:animal/transparent",
+		"nugies_smp_tweaks:animal/seven_hearts"
+	],
+	"icon": {
+		"id": "minecraft:magenta_dye",
+		"components": {
+			"minecraft:custom_model_data": 1315
+		}
+	},
+	"order": 17,
+	"impact": 1
+}

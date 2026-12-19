@@ -1,0 +1,17 @@
+{
+	"loading_priority": 1,
+	"name": {
+		"translate": "power.origins.burning_wrath.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:flame_gradient"
+		]
+	},
+	"type": "origins:modify_damage_dealt",
+	"condition": {
+		"type": "origins:on_fire"
+	},
+	"modifier": {
+		"amount": 3,
+		"operation": "add_base_early"
+	}
+}

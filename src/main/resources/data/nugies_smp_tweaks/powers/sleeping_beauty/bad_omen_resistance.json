@@ -1,0 +1,13 @@
+{
+	"type": "origins:effect_immunity",
+	"effects": [
+		"minecraft:bad_omen"
+	],
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/bad_omen.png",
+			"text": "Cannot receive the Bad Omen effect"
+		}
+	]
+}

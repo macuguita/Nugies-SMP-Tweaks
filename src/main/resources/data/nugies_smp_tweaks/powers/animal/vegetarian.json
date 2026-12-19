@@ -1,0 +1,33 @@
+{
+	"type": "origins:prevent_item_use",
+	"item_condition": {
+		"type": "origins:all_of",
+		"conditions": [
+			{
+				"type": "origins:food"
+			},
+			{
+				"type": "origins:ingredient",
+				"ingredient": {
+					"tag": "origins:meat"
+				}
+			},
+			{
+				"type": "origins:ingredient",
+				"ingredient": {
+					"tag": "origins:ignore_diet"
+				},
+				"inverted": true
+			}
+		]
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/badge/info.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.animal.vegetarian.details"
+			}
+		}
+	]
+}

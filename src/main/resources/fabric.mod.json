@@ -1,0 +1,45 @@
+{
+	"schemaVersion": 1,
+	"id": "nugies_smp_tweaks",
+	"version": "${version}",
+	"name": "Nugies SMP Tweaks",
+	"description": "Tweaks for Nugies SMP",
+	"authors": [
+		"macuguita"
+	],
+	"contact": {
+		"homepage": "https://macuguita.com/"
+	},
+	"license": "EUPL-1.2",
+	"icon": "assets/nugies_smp_tweaks/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			{
+				"value": "com.macuguita.nugies_smp_tweaks.NugiesSMPTweaks",
+				"adapter": "kotlin"
+			}
+		],
+		"client": [
+			{
+				"value": "com.macuguita.nugies_smp_tweaks.client.NugiesSMPTweaksClient",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"mixins": [
+		"nugies_smp_tweaks.mixins.json",
+		{
+			"config": "nugies_smp_tweaks.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"origins": ">=1.13.0-",
+		"fabric-language-kotlin": "*"
+	}
+}

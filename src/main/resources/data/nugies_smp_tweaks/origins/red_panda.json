@@ -1,0 +1,23 @@
+{
+	"name": {
+		"translate": "origin.nugies_smp_tweaks.red_panda.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:tabby_gradient"
+		]
+	},
+	"powers": [
+		"nugies_smp_tweaks:animal/half_size",
+		"nugies_smp_tweaks:animal/night_vision",
+		"nugies_smp_tweaks:animal/carnivore",
+		"nugies_smp_tweaks:animal/red_panda_strong",
+		"origins:climbing"
+	],
+	"icon": {
+		"id": "minecraft:magenta_dye",
+		"components": {
+			"minecraft:custom_model_data": 1319
+		}
+	},
+	"order": 21,
+	"impact": 2
+}

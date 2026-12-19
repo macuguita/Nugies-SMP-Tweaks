@@ -1,0 +1,37 @@
+{
+	"type": "origins:multiple",
+	"force": {
+		"type": "origins:modify_damage_dealt",
+		"modifier": {
+			"operation": "multiply_base_multiplicative",
+			"amount": 0.5
+		},
+		"condition": {
+			"type": "origins:submerged_in",
+			"fluid": "minecraft:water"
+		}
+	},
+	"knockback": {
+		"type": "origins:conditioned_attribute",
+		"modifier": {
+			"id": "*:*",
+			"attribute": "minecraft:generic.attack_knockback",
+			"operation": "add_value",
+			"amount": 2.0
+		},
+		"tick_rate": 10,
+		"condition": {
+			"type": "origins:submerged_in",
+			"fluid": "minecraft:water"
+		}
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/community/silent/badge/icons/sword.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.whale.tail_slap.details"
+			}
+		}
+	]
+}

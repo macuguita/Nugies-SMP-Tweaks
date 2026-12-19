@@ -1,0 +1,9 @@
+{
+	"type": "origins:particle",
+	"particle": "minecraft:electric_spark",
+	"frequency": 15,
+	"count": 1,
+	"speed": 0.05,
+	"visible_in_first_person": false,
+	"hidden": true
+}

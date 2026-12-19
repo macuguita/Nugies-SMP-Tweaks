@@ -1,0 +1,43 @@
+{
+	"type": "origins:multiple",
+	"breathe": {
+		"type": "origins:action_over_time",
+		"interval": 1,
+		"condition": {
+			"type": "origins:submerged_in",
+			"fluid": "minecraft:water"
+		},
+		"entity_action": {
+			"type": "origins:gain_air",
+			"value": 5
+		}
+	},
+	"speed": {
+		"type": "origins:attribute",
+		"modifier": {
+			"id": "*:*",
+			"attribute": "additionalentityattributes:generic.water_speed",
+			"operation": "add_multiplied_base",
+			"amount": 0.8
+		}
+	},
+	"movement": {
+		"type": "origins:like_water"
+	},
+	"vision": {
+		"type": "origins:water_vision"
+	},
+	"aquatic": {
+		"type": "origins:modify_type_tag",
+		"tag": "minecraft:aquatic"
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/water_breathing.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.jellyfish.gills.details"
+			}
+		}
+	]
+}

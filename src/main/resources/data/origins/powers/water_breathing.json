@@ -1,0 +1,10 @@
+{
+	"loading_priority": 1,
+	"name": {
+		"translate": "power.origins.water_breathing.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:ocean_gradient"
+		]
+	},
+	"type": "origins:water_breathing"
+}

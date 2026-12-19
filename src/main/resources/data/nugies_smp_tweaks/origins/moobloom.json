@@ -1,0 +1,22 @@
+{
+	"name": {
+		"translate": "origin.nugies_smp_tweaks.moobloom.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:bloom_gradient"
+		]
+	},
+	"powers": [
+		"nugies_smp_tweaks:moobloom/stew",
+		"nugies_smp_tweaks:moobloom/flower_power",
+		"nugies_smp_tweaks:moobloom/infestation",
+		"nugies_smp_tweaks:moobloom/shedding",
+		"nugies_smp_tweaks:general/insomnia",
+		"nugies_smp_tweaks:moobloom/vegetarian",
+		"nugies_smp_tweaks:moobloom/color_blindness"
+	],
+	"icon": {
+		"id": "minecraft:dandelion"
+	},
+	"order": 6,
+	"impact": 2
+}

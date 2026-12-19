@@ -1,0 +1,41 @@
+{
+	"type": "origins:action_over_time",
+	"interval": 6000,
+	"condition": {
+		"type": "origins:living"
+	},
+	"entity_action": {
+		"type": "origins:choice",
+		"actions": [
+			{
+				"weight": 1,
+				"element": {
+					"type": "origins:give",
+					"stack": {
+						"id": "minecraft:red_mushroom",
+						"count": 1
+					}
+				}
+			},
+			{
+				"weight": 1,
+				"element": {
+					"type": "origins:give",
+					"stack": {
+						"id": "minecraft:brown_mushroom",
+						"count": 1
+					}
+				}
+			}
+		]
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/badge/info.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.moobloom.shedding.details"
+			}
+		}
+	]
+}

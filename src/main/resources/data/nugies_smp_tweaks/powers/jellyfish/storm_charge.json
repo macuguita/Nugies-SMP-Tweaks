@@ -1,0 +1,59 @@
+{
+	"type": "origins:multiple",
+	"rain": {
+		"type": "origins:action_over_time",
+		"interval": 10,
+		"condition": {
+			"type": "origins:all_of",
+			"conditions": [
+				{
+					"type": "origins:in_rain"
+				},
+				{
+					"type": "origins:in_thunderstorm",
+					"inverted": true
+				}
+			]
+		},
+		"entity_action": {
+			"type": "origins:change_resource",
+			"resource": "nugies_smp_tweaks:jellyfish/zap",
+			"change": -10
+		}
+	},
+	"storm": {
+		"type": "origins:action_over_time",
+		"interval": 10,
+		"condition": {
+			"type": "origins:all_of",
+			"conditions": [
+				{
+					"type": "origins:in_rain"
+				},
+				{
+					"type": "origins:in_thunderstorm"
+				}
+			]
+		},
+		"entity_action": {
+			"type": "origins:change_resource",
+			"resource": "nugies_smp_tweaks:jellyfish/zap",
+			"change": -30
+		}
+	},
+	"name": {
+		"translate": "power.nugies_smp_tweaks.jellyfish.storm_charge.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:electric_gradient"
+		]
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/badge/arrow_up.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.jellyfish.storm_charge.details"
+			}
+		}
+	]
+}

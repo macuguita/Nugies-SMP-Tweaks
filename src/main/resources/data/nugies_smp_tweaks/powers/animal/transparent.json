@@ -1,0 +1,19 @@
+{
+	"name": {
+		"translate": "power.nugies_smp_tweaks.animal.transparent.name",
+		"mod_assembler:effects": [
+			"mod_assembler:fade"
+		]
+	},
+	"type": "origins:model_color",
+	"alpha": 0.2,
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/invisibility.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.animal.transparent.details"
+			}
+		}
+	]
+}

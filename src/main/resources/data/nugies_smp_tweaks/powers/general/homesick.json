@@ -1,0 +1,96 @@
+{
+	"type": "origins:multiple",
+	"timer": {
+		"type": "origins:cooldown",
+		"cooldown": 3600,
+		"hud_render": {
+			"should_render": true,
+			"sprite_location": "origins:textures/gui/resource_bar.png",
+			"bar_index": 2,
+			"inverted": true,
+			"condition": {
+				"type": "origins:resource",
+				"resource": "*:*_timer",
+				"comparison": ">",
+				"compare_to": 0
+			}
+		}
+	},
+	"weakness": {
+		"type": "origins:action_over_time",
+		"interval": 20,
+		"condition": {
+			"type": "origins:all_of",
+			"conditions": [
+				{
+					"type": "origins:dimension",
+					"dimension": "minecraft:the_nether",
+					"inverted": true
+				},
+				{
+					"type": "origins:resource",
+					"resource": "*:*_timer",
+					"comparison": "==",
+					"compare_to": 0
+				}
+			]
+		},
+		"entity_action": {
+			"type": "origins:apply_effect",
+			"effect": {
+				"id": "minecraft:weakness",
+				"duration": 40,
+				"amplifier": 0,
+				"show_particles": false,
+				"show_icon": true
+			}
+		}
+	},
+	"shaking": {
+		"type": "origins:shaking",
+		"condition": {
+			"type": "origins:all_of",
+			"conditions": [
+				{
+					"type": "origins:dimension",
+					"dimension": "minecraft:the_nether",
+					"inverted": true
+				},
+				{
+					"type": "origins:resource",
+					"resource": "*:*_timer",
+					"comparison": "==",
+					"compare_to": 0
+				}
+			]
+		}
+	},
+	"gold": {
+		"type": "origins:action_on_item_use",
+		"entity_action": {
+			"type": "origins:trigger_cooldown",
+			"power": "*:*_timer"
+		},
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"tag": "c:foods/golden"
+			}
+		}
+	},
+	"name": {
+		"translate": "power.nugies_smp_tweaks.general.homesick.name",
+		"mod_assembler:effects": [
+			"mod_assembler:shake"
+		]
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/weakness.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.general.homesick.details"
+			}
+		}
+	]
+}

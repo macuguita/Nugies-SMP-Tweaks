@@ -1,0 +1,32 @@
+{
+	"type": "origins:modify_projectile_damage",
+	"condition": {
+		"type": "origins:equipped_item",
+		"equipment_slot": "mainhand",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "minecraft:crossbow"
+			}
+		}
+	},
+	"modifier": {
+		"operation": "multiply_total_multiplicative",
+		"amount": 0.75
+	},
+	"name": {
+		"translate": "power.nugies_smp_tweaks.piglin.crossbow_master.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:gold_gradient"
+		]
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/community/silent/badge/icons/sword.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.piglin.crossbow_master.details"
+			}
+		}
+	]
+}

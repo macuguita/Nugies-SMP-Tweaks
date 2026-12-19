@@ -1,0 +1,25 @@
+{
+	"type": "nugies_smp_tweaks:echolocation",
+	"name": {
+		"translate": "power.nugies_smp_tweaks.warden.echolocation.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:sculk_gradient"
+		]
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/darkness.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.warden.echolocation.darkness"
+			}
+		},
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/glowing.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.warden.echolocation.sound"
+			}
+		}
+	]
+}

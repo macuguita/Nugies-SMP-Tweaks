@@ -1,0 +1,105 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "nugies_smp_tweaks:tags/owner_tag.png",
+      "height": 7,
+      "ascent": 7,
+      "chars": [
+        "\uE000"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nugies_smp_tweaks:tags/coowner_tag.png",
+      "height": 7,
+      "ascent": 7,
+      "chars": [
+        "\uE001"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nugies_smp_tweaks:tags/admin_tag.png",
+      "height": 7,
+      "ascent": 7,
+      "chars": [
+        "\uE002"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nugies_smp_tweaks:tags/moderator_tag.png",
+      "height": 7,
+      "ascent": 7,
+      "chars": [
+        "\uE003"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nugies_smp_tweaks:tags/owner_text.png",
+      "height": 7,
+      "ascent": 7,
+      "chars": [
+        "\uE004"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nugies_smp_tweaks:tags/coowner_text.png",
+      "height": 7,
+      "ascent": 7,
+      "chars": [
+        "\uE005"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nugies_smp_tweaks:tags/admin_text.png",
+      "height": 7,
+      "ascent": 7,
+      "chars": [
+        "\uE006"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "nugies_smp_tweaks:tags/moderator_text.png",
+      "height": 7,
+      "ascent": 7,
+      "chars": [
+        "\uE007"
+      ]
+    },
+    {
+      "type": "space",
+      "advances": {
+        " ": 4,
+        "\uE101": -1,
+        "\uE102": -2,
+        "\uE103": -4,
+        "\uE104": -8,
+        "\uE105": -16,
+        "\uE106": -32,
+        "\uE107": -64,
+        "\uE108": -128,
+        "\uE109": -256,
+        "\uE110": -512,
+        "\uE112": 1,
+        "\uE113": 2,
+        "\uE114": 4,
+        "\uE115": 8,
+        "\uE116": 16,
+        "\uE117": 32,
+        "\uE118": 64,
+        "\uE119": 128,
+        "\uE120": 256,
+        "\uE121": 512,
+        "\uE131": -31,
+        "\uE142": -42,
+        "\uE151": -51
+      }
+    }
+  ]
+}

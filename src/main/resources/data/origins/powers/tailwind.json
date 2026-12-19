@@ -1,0 +1,17 @@
+{
+	"loading_priority": 1,
+	"name": {
+		"translate": "power.origins.tailwind.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:feather_gradient",
+			"nugies_smp_tweaks:wind_sway"
+		]
+	},
+	"type": "origins:attribute",
+	"modifier": {
+		"id": "*:*",
+		"attribute": "minecraft:generic.movement_speed",
+		"amount": 0.2,
+		"operation": "add_multiplied_base"
+	}
+}

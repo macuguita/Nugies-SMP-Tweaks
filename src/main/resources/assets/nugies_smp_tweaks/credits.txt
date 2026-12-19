@@ -1,0 +1,6 @@
+Firefly Poop texture adapted from "Unused Textures" by Malcolm Riley
+(https://github.com/malcolmriley/unused-textures), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+Animal Origins (Cat, Duck, Gecko, Giraffe, Grasshopper, Lizard, Red Panda, Shark, Sheep)
+hard-forked and modernized from "Animal Origins" by Ellipog (https://modrinth.com/mod/animal-origins),
+MIT License.

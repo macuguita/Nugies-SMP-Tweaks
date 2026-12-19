@@ -1,0 +1,23 @@
+{
+	"loading_priority": 1,
+	"name": {
+		"translate": "origin.origins.feline.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:tabby_gradient"
+		]
+	},
+	"powers": [
+		"origins:fall_immunity",
+		"origins:sprint_jump",
+		"origins:velvet_paws",
+		"origins:nine_lives",
+		"origins:weak_arms",
+		"origins:scare_creepers",
+		"origins:cat_vision"
+	],
+	"icon": {
+		"id": "minecraft:orange_wool"
+	},
+	"order": 0,
+	"impact": 2
+}

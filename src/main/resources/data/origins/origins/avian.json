@@ -1,0 +1,23 @@
+{
+	"loading_priority": 1,
+	"name": {
+		"translate": "origin.origins.avian.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:feather_gradient",
+			"nugies_smp_tweaks:float_gentle"
+		]
+	},
+	"powers": [
+		"origins:slow_falling",
+		"origins:fresh_air",
+		"origins:like_air",
+		"origins:tailwind",
+		"origins:lay_eggs",
+		"origins:vegetarian"
+	],
+	"icon": {
+		"id": "minecraft:feather"
+	},
+	"order": 0,
+	"impact": 1
+}

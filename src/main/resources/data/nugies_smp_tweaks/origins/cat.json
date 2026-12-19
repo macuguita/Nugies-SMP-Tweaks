@@ -1,0 +1,26 @@
+{
+	"name": {
+		"translate": "origin.nugies_smp_tweaks.cat.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:tabby_gradient"
+		]
+	},
+	"powers": [
+		"nugies_smp_tweaks:animal/quarter_size",
+		"nugies_smp_tweaks:animal/carnivore",
+		"nugies_smp_tweaks:animal/night_vision",
+		"nugies_smp_tweaks:animal/three_hearts",
+		"nugies_smp_tweaks:animal/stronger_burn",
+		"nugies_smp_tweaks:animal/transparent_crouch",
+		"origins:fall_immunity",
+		"origins:launch_into_air"
+	],
+	"icon": {
+		"id": "minecraft:magenta_dye",
+		"components": {
+			"minecraft:custom_model_data": 1313
+		}
+	},
+	"order": 15,
+	"impact": 3
+}

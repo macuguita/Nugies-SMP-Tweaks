@@ -1,0 +1,16 @@
+{
+	"type": "origins:modify_exhaustion",
+	"modifier": {
+		"operation": "multiply_base_multiplicative",
+		"amount": 0.75
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/hunger.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.warden.hungry.details"
+			}
+		}
+	]
+}

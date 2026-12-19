@@ -1,0 +1,30 @@
+{
+	"type": "origins:damage_over_time",
+	"interval": 100,
+	"damage": 3,
+	"damage_type": "nugies_smp_tweaks:overheat",
+	"condition": {
+		"type": "origins:all_of",
+		"conditions": [
+			{
+				"type": "origins:biome",
+				"condition": {
+					"type": "origins:precipitation",
+					"precipitation": "none"
+				}
+			},
+			{
+				"type": "origins:exposed_to_sun"
+			}
+		]
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/wither.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.snow_golem.hot_biomes.details"
+			}
+		}
+	]
+}

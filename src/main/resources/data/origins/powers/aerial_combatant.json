@@ -1,0 +1,18 @@
+{
+	"loading_priority": 1,
+	"name": {
+		"translate": "power.origins.aerial_combatant.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:breeze_gradient"
+		]
+	},
+	"type": "origins:modify_damage_dealt",
+	"modifier": {
+		"id": "*:*",
+		"amount": 1,
+		"operation": "multiply_base_multiplicative"
+	},
+	"condition": {
+		"type": "origins:fall_flying"
+	}
+}

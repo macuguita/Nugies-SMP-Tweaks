@@ -1,0 +1,36 @@
+{
+	"type": "origins:prevent_item_use",
+	"item_condition": {
+		"type": "origins:all_of",
+		"conditions": [
+			{
+				"type": "origins:food"
+			},
+			{
+				"type": "origins:any_of",
+				"conditions": [
+					{
+						"type": "origins:ingredient",
+						"ingredient": {
+							"tag": "origins:meat"
+						}
+					},
+					{
+						"type": "origins:ingredient",
+						"ingredient": {
+							"tag": "c:foods/golden"
+						}
+					}
+				],
+				"inverted": true
+			},
+			{
+				"type": "origins:ingredient",
+				"ingredient": {
+					"tag": "origins:ignore_diet"
+				},
+				"inverted": true
+			}
+		]
+	}
+}

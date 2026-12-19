@@ -1,0 +1,84 @@
+{
+	"loading_priority": 1,
+	"name": {
+		"translate": "power.origins.climbing.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:crimson_web_gradient"
+		]
+	},
+	"type": "origins:multiple",
+	"toggle": {
+		"type": "origins:toggle",
+		"key": {
+			"key": "key.origins.primary_active",
+			"continuous": false
+		}
+	},
+	"climbing": {
+		"type": "origins:climbing",
+		"condition": {
+			"type": "origins:all_of",
+			"conditions": [
+				{
+					"type": "origins:power_active",
+					"power": "*:*_toggle"
+				},
+				{
+					"type": "origins:any_of",
+					"conditions": [
+						{
+							"type": "origins:all_of",
+							"conditions": [
+								{
+									"type": "origins:sneaking",
+									"inverted": true
+								},
+								{
+									"type": "origins:collided_horizontally"
+								}
+							]
+						},
+						{
+							"type": "origins:all_of",
+							"conditions": [
+								{
+									"type": "origins:sneaking"
+								},
+								{
+									"type": "origins:any_of",
+									"conditions": [
+										{
+											"type": "origins:block_collision",
+											"offset_x": 0.01,
+											"offset_z": 0.01
+										},
+										{
+											"type": "origins:block_collision",
+											"offset_x": -0.01,
+											"offset_z": -0.01
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/badge/toggle.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.origins.climbing.keybind",
+				"with": [
+					{
+						"keybind": "key.origins.primary_active",
+						"color": "aqua"
+					}
+				]
+			}
+		}
+	]
+}

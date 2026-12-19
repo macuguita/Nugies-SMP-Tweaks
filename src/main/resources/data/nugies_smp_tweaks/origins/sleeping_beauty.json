@@ -1,0 +1,24 @@
+{
+	"name": {
+		"translate": "origin.nugies_smp_tweaks.sleeping_beauty.name",
+		"mod_assembler:effects": [
+			"nugies_smp_tweaks:dream_gradient",
+			"nugies_smp_tweaks:float_gentle"
+		]
+	},
+	"powers": [
+		"nugies_smp_tweaks:sleeping_beauty/enhanced_regeneration",
+		"nugies_smp_tweaks:sleeping_beauty/potion_duration_extension",
+		"nugies_smp_tweaks:sleeping_beauty/bad_omen_resistance",
+		"nugies_smp_tweaks:sleeping_beauty/sleep_deprivation",
+		"nugies_smp_tweaks:sleeping_beauty/poison_vulnerability"
+	],
+	"icon": {
+		"id": "minecraft:magenta_dye",
+		"components": {
+			"minecraft:custom_model_data": 1308
+		}
+	},
+	"order": 2,
+	"impact": 2
+}
