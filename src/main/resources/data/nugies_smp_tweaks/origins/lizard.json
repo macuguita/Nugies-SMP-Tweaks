@@ -7,7 +7,7 @@
 	},
 	"powers": [
 		"nugies_smp_tweaks:animal/lizard_climb",
-		"nugies_smp_tweaks:animal/vegetarian",
+		"origins:vegetarian",
 		"nugies_smp_tweaks:animal/heal_in_daylight"
 	],
 	"icon": {

@@ -6,9 +6,9 @@
 		]
 	},
 	"powers": [
-		"nugies_smp_tweaks:animal/half_size",
-		"nugies_smp_tweaks:animal/night_vision",
-		"nugies_smp_tweaks:animal/carnivore",
+		"nugies_smp_tweaks:general/half_size",
+		"nugies_smp_tweaks:general/night_vision",
+		"origins:carnivore",
 		"nugies_smp_tweaks:animal/red_panda_strong",
 		"origins:climbing"
 	],

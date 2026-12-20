@@ -1,6 +1,6 @@
 {
 	"name": {
-		"translate": "power.nugies_smp_tweaks.animal.featherweight.name",
+		"translate": "power.nugies_smp_tweaks.general.featherweight.name",
 		"assembler_core:effects": [
 			"nugies_smp_tweaks:float_gentle"
 		]
@@ -22,7 +22,7 @@
 			"type": "origins:tooltip",
 			"sprite": "minecraft:textures/mob_effect/slow_falling.png",
 			"text": {
-				"translate": "badge.nugies_smp_tweaks.animal.featherweight.details"
+				"translate": "badge.nugies_smp_tweaks.general.featherweight.details"
 			}
 		}
 	]

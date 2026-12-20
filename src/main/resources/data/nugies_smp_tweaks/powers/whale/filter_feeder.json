@@ -11,21 +11,49 @@
 			"type": "nugies_smp_tweaks:gulp"
 		}
 	},
-	"seafood": {
-		"type": "origins:modify_food",
+	"no_food": {
+		"type": "origins:prevent_item_use",
+		"item_condition": {
+			"type": "origins:all_of",
+			"conditions": [
+				{
+					"type": "origins:food"
+				},
+				{
+					"type": "origins:ingredient",
+					"ingredient": {
+						"tag": "nugies_smp_tweaks:fish_buckets"
+					},
+					"inverted": true
+				},
+				{
+					"type": "origins:ingredient",
+					"ingredient": {
+						"tag": "origins:ignore_diet"
+					},
+					"inverted": true
+				}
+			]
+		}
+	},
+	"eat_fish_bucket": {
+		"type": "origins:edible_item",
+		"condition": {
+			"type": "origins:sneaking",
+			"inverted": true
+		},
 		"item_condition": {
 			"type": "origins:ingredient",
 			"ingredient": {
-				"tag": "minecraft:fishes"
+				"tag": "nugies_smp_tweaks:fish_buckets"
 			}
 		},
-		"food_modifier": {
-			"operation": "multiply_base_multiplicative",
-			"amount": 0.5
+		"food_component": {
+			"nutrition": 6,
+			"saturation": 6.0
 		},
-		"saturation_modifier": {
-			"operation": "multiply_base_multiplicative",
-			"amount": 0.5
+		"result_stack": {
+			"id": "minecraft:water_bucket"
 		},
 		"entity_action": {
 			"type": "origins:and",

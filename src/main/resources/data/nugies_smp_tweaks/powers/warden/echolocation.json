@@ -1,5 +1,19 @@
 {
 	"type": "nugies_smp_tweaks:echolocation",
+	"condition": {
+		"type": "origins:any_of",
+		"conditions": [
+			{
+				"type": "origins:gamemode",
+				"gamemode": "creative"
+			},
+			{
+				"type": "origins:gamemode",
+				"gamemode": "spectator"
+			}
+		],
+		"inverted": true
+	},
 	"name": {
 		"translate": "power.nugies_smp_tweaks.warden.echolocation.name",
 		"assembler_core:effects": [

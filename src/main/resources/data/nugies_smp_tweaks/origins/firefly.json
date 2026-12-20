@@ -7,10 +7,10 @@
 		]
 	},
 	"powers": [
-		"nugies_smp_tweaks:general/tiny",
+		"nugies_smp_tweaks:general/half_size",
 		"nugies_smp_tweaks:firefly/firefly_poop",
 		"nugies_smp_tweaks:general/levitate",
-		"nugies_smp_tweaks:firefly/frail",
+		"nugies_smp_tweaks:general/six_hearts",
 		"nugies_smp_tweaks:firefly/hard_to_see"
 	],
 	"icon": {

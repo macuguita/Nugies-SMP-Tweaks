@@ -21,7 +21,6 @@ class EcholocationPowerType(
 	val ringWidth: Float,
 	val ringMaxRadius: Float,
 	val blurRadius: Float,
-	val clickCooldown: Int,
 	condition: Optional<EntityCondition>
 ) : PowerType(condition) {
 
@@ -35,7 +34,6 @@ class EcholocationPowerType(
 		const val DEFAULT_RING_WIDTH = 0.6f
 		const val DEFAULT_RING_MAX_RADIUS = 18.0f
 		const val DEFAULT_BLUR_RADIUS = 4.0f
-		const val DEFAULT_CLICK_COOLDOWN = 40
 
 		val DATA_FACTORY: TypedDataObjectFactory<EcholocationPowerType> = createConditionedDataFactory(
 			SerializableData()
@@ -45,8 +43,7 @@ class EcholocationPowerType(
 				.add("ambient", SerializableDataTypes.NON_NEGATIVE_FLOAT, DEFAULT_AMBIENT)
 				.add("ring_width", SerializableDataTypes.POSITIVE_FLOAT, DEFAULT_RING_WIDTH)
 				.add("ring_max_radius", SerializableDataTypes.POSITIVE_FLOAT, DEFAULT_RING_MAX_RADIUS)
-				.add("blur_radius", SerializableDataTypes.NON_NEGATIVE_FLOAT, DEFAULT_BLUR_RADIUS)
-				.add("click_cooldown", SerializableDataTypes.NON_NEGATIVE_INT, DEFAULT_CLICK_COOLDOWN),
+				.add("blur_radius", SerializableDataTypes.NON_NEGATIVE_FLOAT, DEFAULT_BLUR_RADIUS),
 			{ data, condition ->
 				EcholocationPowerType(
 					data.get("range"),
@@ -56,7 +53,6 @@ class EcholocationPowerType(
 					data.get("ring_width"),
 					data.get("ring_max_radius"),
 					data.get("blur_radius"),
-					data.get("click_cooldown"),
 					condition
 				)
 			},
@@ -69,7 +65,6 @@ class EcholocationPowerType(
 					.set("ring_width", powerType.ringWidth)
 					.set("ring_max_radius", powerType.ringMaxRadius)
 					.set("blur_radius", powerType.blurRadius)
-					.set("click_cooldown", powerType.clickCooldown)
 			}
 		)
 	}

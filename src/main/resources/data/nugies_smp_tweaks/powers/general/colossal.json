@@ -37,7 +37,7 @@
 			"type": "origins:tooltip",
 			"sprite": "origins:textures/gui/badge/arrow_up.png",
 			"text": {
-				"translate": "badge.nugies_smp_tweaks.whale.size.details"
+				"translate": "badge.nugies_smp_tweaks.general.colossal.details"
 			}
 		}
 	]

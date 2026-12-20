@@ -19,5 +19,14 @@
 			"operation": "add_multiplied_total",
 			"amount": -0.067
 		}
+	],
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/badge/info.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.general.short.details"
+			}
+		}
 	]
 }

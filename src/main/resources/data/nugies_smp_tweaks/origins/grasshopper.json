@@ -7,10 +7,10 @@
 		]
 	},
 	"powers": [
-		"nugies_smp_tweaks:animal/quarter_size",
+		"nugies_smp_tweaks:general/quarter_size",
 		"nugies_smp_tweaks:animal/higher_motion",
-		"nugies_smp_tweaks:animal/vegetarian",
-		"nugies_smp_tweaks:animal/five_hearts"
+		"origins:vegetarian",
+		"nugies_smp_tweaks:general/five_hearts"
 	],
 	"icon": {
 		"id": "minecraft:magenta_dye",

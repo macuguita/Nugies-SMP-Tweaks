@@ -6,9 +6,9 @@
 		]
 	},
 	"powers": [
-		"nugies_smp_tweaks:animal/fifteen_hearts",
+		"nugies_smp_tweaks:general/fifteen_hearts",
 		"nugies_smp_tweaks:animal/attack_damage",
-		"nugies_smp_tweaks:animal/carnivore",
+		"origins:carnivore",
 		"origins:water_breathing"
 	],
 	"icon": {

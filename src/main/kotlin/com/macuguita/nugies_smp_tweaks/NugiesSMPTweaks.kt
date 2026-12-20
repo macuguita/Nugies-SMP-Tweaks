@@ -1,6 +1,5 @@
 package com.macuguita.nugies_smp_tweaks
 
-import com.macuguita.nugies_smp_tweaks.mechanic.EcholocationHandler
 import com.macuguita.nugies_smp_tweaks.mechanic.GulpTracker
 import com.macuguita.nugies_smp_tweaks.networking.ModPackets
 import com.macuguita.nugies_smp_tweaks.networking.ModPacketsC2S
@@ -38,7 +37,6 @@ object NugiesSMPTweaks : ModInitializer {
 
 		ModPackets.register()
 		ModPacketsC2S.register()
-		EcholocationHandler.register()
 		GulpTracker.register()
 	}
 

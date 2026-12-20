@@ -6,7 +6,7 @@
 		]
 	},
 	"powers": [
-		"nugies_smp_tweaks:wither_skeleton/tall",
+		"nugies_smp_tweaks:general/tall",
 		"origins:nether_spawn",
 		"nugies_smp_tweaks:general/homesick",
 		"origins:water_vulnerability",

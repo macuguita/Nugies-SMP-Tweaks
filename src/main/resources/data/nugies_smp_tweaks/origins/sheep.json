@@ -7,9 +7,9 @@
 		]
 	},
 	"powers": [
-		"nugies_smp_tweaks:animal/vegetarian",
-		"nugies_smp_tweaks:animal/half_size",
-		"nugies_smp_tweaks:animal/featherweight"
+		"origins:vegetarian",
+		"nugies_smp_tweaks:general/half_size",
+		"nugies_smp_tweaks:general/featherweight"
 	],
 	"icon": {
 		"id": "minecraft:magenta_dye",

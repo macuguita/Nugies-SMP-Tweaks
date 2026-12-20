@@ -7,11 +7,11 @@
 		]
 	},
 	"powers": [
-		"nugies_smp_tweaks:animal/featherweight",
+		"nugies_smp_tweaks:general/featherweight",
 		"nugies_smp_tweaks:animal/walk_on_water",
-		"nugies_smp_tweaks:animal/vegetarian",
-		"nugies_smp_tweaks:animal/half_size",
-		"nugies_smp_tweaks:animal/seven_hearts",
+		"origins:vegetarian",
+		"nugies_smp_tweaks:general/half_size",
+		"nugies_smp_tweaks:general/seven_hearts",
 		"nugies_smp_tweaks:animal/quack"
 	],
 	"icon": {

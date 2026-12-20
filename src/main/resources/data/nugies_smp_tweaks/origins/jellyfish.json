@@ -7,12 +7,13 @@
 		]
 	},
 	"powers": [
-		"nugies_smp_tweaks:jellyfish/tiny",
+		"nugies_smp_tweaks:general/half_size",
+		"nugies_smp_tweaks:general/seven_hearts",
 		"nugies_smp_tweaks:jellyfish/see_through",
 		"nugies_smp_tweaks:jellyfish/gills",
 		"nugies_smp_tweaks:jellyfish/drying_out",
 		"nugies_smp_tweaks:jellyfish/drift",
-		"nugies_smp_tweaks:jellyfish/float",
+		"nugies_smp_tweaks:general/levitate",
 		"nugies_smp_tweaks:jellyfish/stinger",
 		"nugies_smp_tweaks:jellyfish/live_wire",
 		"nugies_smp_tweaks:jellyfish/zap",

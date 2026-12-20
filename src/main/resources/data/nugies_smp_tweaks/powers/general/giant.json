@@ -5,37 +5,46 @@
 			"id": "*:*",
 			"attribute": "minecraft:generic.scale",
 			"operation": "add_multiplied_total",
-			"amount": 0.275
-		},
-		{
-			"id": "*:*",
-			"attribute": "minecraft:player.block_interaction_range",
-			"operation": "add_multiplied_total",
-			"amount": 0.129
-		},
-		{
-			"id": "*:*",
-			"attribute": "minecraft:player.entity_interaction_range",
-			"operation": "add_multiplied_total",
-			"amount": 0.129
+			"amount": 0.6
 		},
 		{
 			"id": "*:*",
 			"attribute": "minecraft:generic.step_height",
 			"operation": "add_multiplied_total",
-			"amount": 0.275
+			"amount": 0.6
+		},
+		{
+			"id": "*:*",
+			"attribute": "minecraft:player.block_interaction_range",
+			"operation": "add_multiplied_total",
+			"amount": 0.1325
+		},
+		{
+			"id": "*:*",
+			"attribute": "minecraft:player.entity_interaction_range",
+			"operation": "add_multiplied_total",
+			"amount": 0.1325
 		},
 		{
 			"id": "*:*",
 			"attribute": "minecraft:generic.safe_fall_distance",
 			"operation": "add_multiplied_total",
-			"amount": 0.275
+			"amount": 0.6
 		},
 		{
 			"id": "*:*",
 			"attribute": "minecraft:generic.fall_damage_multiplier",
 			"operation": "add_multiplied_total",
-			"amount": -0.2157
+			"amount": -0.375
+		}
+	],
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/badge/arrow_up.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.general.giant.details"
+			}
 		}
 	]
 }

@@ -6,9 +6,9 @@
 		]
 	},
 	"powers": [
-		"nugies_smp_tweaks:animal/vegetarian",
-		"nugies_smp_tweaks:animal/fifteen_hearts",
-		"nugies_smp_tweaks:animal/tall",
+		"origins:vegetarian",
+		"nugies_smp_tweaks:general/fifteen_hearts",
+		"nugies_smp_tweaks:general/huge",
 		"origins:no_shield",
 		"origins:light_armor"
 	],

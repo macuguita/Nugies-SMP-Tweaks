@@ -4,7 +4,7 @@
 		"id": "*:*",
 		"attribute": "minecraft:generic.max_health",
 		"operation": "add_value",
-		"amount": -10
+		"amount": -14
 	},
 	"update_health": true,
 	"badges": [
@@ -12,7 +12,7 @@
 			"type": "origins:tooltip",
 			"sprite": "minecraft:textures/mob_effect/instant_damage.png",
 			"text": {
-				"translate": "badge.nugies_smp_tweaks.animal.five_hearts.details"
+				"translate": "badge.nugies_smp_tweaks.general.three_hearts.details"
 			}
 		}
 	]
