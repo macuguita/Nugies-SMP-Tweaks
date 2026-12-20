@@ -1,7 +1,6 @@
 {
 	"replace": false,
 	"origins": [
-		"nugies_smp_tweaks:sleeping_beauty",
 		"nugies_smp_tweaks:warden",
 		"nugies_smp_tweaks:whale",
 		"nugies_smp_tweaks:jellyfish",
@@ -23,6 +22,8 @@
 		"nugies_smp_tweaks:red_panda",
 		"nugies_smp_tweaks:shark",
 		"nugies_smp_tweaks:sheep",
-		"nugies_smp_tweaks:otter"
+		"nugies_smp_tweaks:otter",
+		"nugies_smp_tweaks:tinker_bell",
+		"nugies_smp_tweaks:caffeine_addict"
 	]
 }

@@ -1,0 +1,24 @@
+{
+	"type": "origins:attribute",
+	"name": {
+		"translate": "power.nugies_smp_tweaks.caffeine_addict.jittery.name",
+		"assembler_core:effects": [
+			"assembler_core:shake"
+		]
+	},
+	"modifier": {
+		"id": "*:*",
+		"attribute": "minecraft:generic.movement_speed",
+		"operation": "add_multiplied_total",
+		"amount": 0.1
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/speed.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.caffeine_addict.jittery.details"
+			}
+		}
+	]
+}

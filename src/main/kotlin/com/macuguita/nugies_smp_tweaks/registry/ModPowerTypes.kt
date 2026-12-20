@@ -2,6 +2,7 @@ package com.macuguita.nugies_smp_tweaks.registry
 
 import com.macuguita.nugies_smp_tweaks.NugiesSMPTweaks
 import com.macuguita.nugies_smp_tweaks.power.type.BurrowPowerType
+import com.macuguita.nugies_smp_tweaks.power.type.DynamicLightPowerType
 import com.macuguita.nugies_smp_tweaks.power.type.EcholocationPowerType
 import com.macuguita.nugies_smp_tweaks.power.type.HoverPowerType
 import com.macuguita.nugies_smp_tweaks.power.type.KeyHeldPowerType
@@ -15,6 +16,9 @@ import net.minecraft.core.Registry
 object ModPowerTypes {
 	val BURROW: PowerConfiguration<BurrowPowerType> =
 		register(PowerConfiguration.of(NugiesSMPTweaks.id("burrow"), BurrowPowerType.DATA_FACTORY))
+
+	val DYNAMIC_LIGHT: PowerConfiguration<DynamicLightPowerType> =
+		register(PowerConfiguration.of(NugiesSMPTweaks.id("dynamic_light"), DynamicLightPowerType.DATA_FACTORY))
 
 	val ECHOLOCATION: PowerConfiguration<EcholocationPowerType> =
 		register(PowerConfiguration.of(NugiesSMPTweaks.id("echolocation"), EcholocationPowerType.DATA_FACTORY))

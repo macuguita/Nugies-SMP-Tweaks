@@ -1,0 +1,15 @@
+{
+	"type": "nugies_smp_tweaks:dynamic_light",
+	"light_level": 7,
+	"max_ambient_light": 7,
+	"particle": "minecraft:wax_on",
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/glowing.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.tinker_bell.pixie_light.details"
+			}
+		}
+	]
+}

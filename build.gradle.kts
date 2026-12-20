@@ -15,6 +15,16 @@ repositories {
 	// for more information about repositories.
 	exclusiveContent {
 		forRepository {
+			maven("https://maven.gegy.dev/releases/")
+		}
+		filter {
+			includeGroup("dev.lambdaurora.lambdynamiclights")
+			includeGroup("dev.lambdaurora")
+			includeGroup("io.github.queerbric")
+		}
+	}
+	exclusiveContent {
+		forRepository {
 			maven("https://maven.macuguita.com/releases/")
 			maven("https://maven.macuguita.com/snapshots/")
 		}
@@ -80,6 +90,10 @@ dependencies {
     modImplementation("net.fabricmc:fabric-language-kotlin:${providers.gradleProperty("fabric_kotlin_version").get()}")
 
     modApi("com.macuguita:assembler_core-fabric:${providers.gradleProperty("assembler_core_version").get()}")
+	// Optional at runtime: players without it just don't see the light.
+	"modClientCompileOnly"("dev.lambdaurora.lambdynamiclights:lambdynamiclights-api:${providers.gradleProperty("lambdynamiclights_version").get()}")
+	// So the light actually shows in runClient.
+	modLocalRuntime("dev.lambdaurora.lambdynamiclights:lambdynamiclights-runtime:${providers.gradleProperty("lambdynamiclights_version").get()}")
 	modImplementation("io.github.apace100:origins-fabric:1.13.0-pre.4+mc.1.21.1") {
 		exclude(group = "carpet")
 		exclude(group = "net.fabricmc")

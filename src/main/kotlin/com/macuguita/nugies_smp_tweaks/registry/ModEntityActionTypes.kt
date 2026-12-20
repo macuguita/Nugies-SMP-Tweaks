@@ -1,6 +1,7 @@
 package com.macuguita.nugies_smp_tweaks.registry
 
 import com.macuguita.nugies_smp_tweaks.NugiesSMPTweaks
+import com.macuguita.nugies_smp_tweaks.action.type.entity.FairyDustEntityActionType
 import com.macuguita.nugies_smp_tweaks.action.type.entity.GulpEntityActionType
 import com.macuguita.nugies_smp_tweaks.action.type.entity.SniffEntityActionType
 import com.macuguita.nugies_smp_tweaks.action.type.entity.ZapEntityActionType
@@ -10,6 +11,9 @@ import io.github.apace100.apoli.registry.ApoliRegistries
 import net.minecraft.core.Registry
 
 object ModEntityActionTypes {
+	val FAIRY_DUST: ActionConfiguration<FairyDustEntityActionType> =
+		register(ActionConfiguration.of(NugiesSMPTweaks.id("fairy_dust"), FairyDustEntityActionType.DATA_FACTORY))
+
 	val GULP: ActionConfiguration<GulpEntityActionType> =
 		register(ActionConfiguration.of(NugiesSMPTweaks.id("gulp"), GulpEntityActionType.DATA_FACTORY))
 

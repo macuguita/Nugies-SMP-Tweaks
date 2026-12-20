@@ -3,7 +3,7 @@
 	"cooldown": 60,
 	"hud_render": {
 		"should_render": true,
-		"sprite_location": "origins:textures/gui/resource_bar.png",
+		"sprite_location": "origins:textures/gui/community/huang/resource_bar_01.png",
 		"bar_index": 8
 	},
 	"entity_type": "minecraft:breeze_wind_charge",

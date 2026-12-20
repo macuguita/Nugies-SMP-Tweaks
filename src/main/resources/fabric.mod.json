@@ -25,6 +25,12 @@
 				"value": "com.macuguita.nugies_smp_tweaks.client.NugiesSMPTweaksClient",
 				"adapter": "kotlin"
 			}
+		],
+		"lambdynlights:initializer": [
+			{
+				"value": "com.macuguita.nugies_smp_tweaks.client.light.PlayerDynamicLights",
+				"adapter": "kotlin"
+			}
 		]
 	},
 	"mixins": [
@@ -42,5 +48,8 @@
 		"origins": ">=1.13.0-",
 		"fabric-language-kotlin": "*",
 		"assembler_core": "*"
+	},
+	"suggests": {
+		"lambdynlights": "*"
 	}
 }

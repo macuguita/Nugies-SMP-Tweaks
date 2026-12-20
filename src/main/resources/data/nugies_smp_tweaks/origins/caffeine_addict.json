@@ -1,0 +1,21 @@
+{
+	"name": {
+		"translate": "origin.nugies_smp_tweaks.caffeine_addict.name",
+		"assembler_core:effects": [
+			"assembler_core:shake"
+		]
+	},
+	"powers": [
+		"nugies_smp_tweaks:caffeine_addict/jittery",
+		"nugies_smp_tweaks:caffeine_addict/wired",
+		"nugies_smp_tweaks:caffeine_addict/caffeine_rush",
+		"nugies_smp_tweaks:general/insomnia",
+		"nugies_smp_tweaks:general/eight_hearts"
+	],
+	"icon": {
+		"id": "minecraft:cocoa_beans"
+	},
+	"order": 26,
+	"impact": 2,
+	"unchoosable": true
+}
