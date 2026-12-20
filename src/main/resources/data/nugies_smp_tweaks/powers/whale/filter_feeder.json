@@ -56,7 +56,7 @@
 	},
 	"name": {
 		"translate": "power.nugies_smp_tweaks.whale.filter_feeder.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:ocean_gradient"
 		]
 	},

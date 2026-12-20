@@ -1,9 +1,9 @@
 {
 	"name": {
 		"translate": "origin.nugies_smp_tweaks.gecko.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:pond_gradient",
-			"mod_assembler:fade"
+			"assembler_core:fade"
 		]
 	},
 	"powers": [

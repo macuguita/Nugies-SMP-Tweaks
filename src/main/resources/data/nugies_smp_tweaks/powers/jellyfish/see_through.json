@@ -6,8 +6,8 @@
 	"alpha": 0.55,
 	"name": {
 		"translate": "power.nugies_smp_tweaks.jellyfish.see_through.name",
-		"mod_assembler:effects": [
-			"mod_assembler:fade"
+		"assembler_core:effects": [
+			"assembler_core:fade"
 		]
 	}
 }

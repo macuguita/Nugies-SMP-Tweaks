@@ -505,7 +505,7 @@
 	},
 	"name": {
 		"translate": "power.nugies_smp_tweaks.moobloom.flower_power.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:bloom_gradient"
 		]
 	},

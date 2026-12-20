@@ -36,7 +36,7 @@
 	],
 	"name": {
 		"translate": "power.nugies_smp_tweaks.sleeping_beauty.potion_duration_extension.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:dream_gradient"
 		]
 	}

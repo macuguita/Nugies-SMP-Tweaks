@@ -5,7 +5,7 @@
 	"multiplier": 2,
 	"name": {
 		"translate": "power.nugies_smp_tweaks.breezeborn.like_air.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:wind_sway"
 		]
 	},

@@ -2,7 +2,7 @@
 	"loading_priority": 1,
 	"name": {
 		"translate": "power.origins.shulker_inventory.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:shulk_gradient"
 		]
 	},

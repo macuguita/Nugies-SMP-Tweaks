@@ -80,8 +80,8 @@
 	},
 	"name": {
 		"translate": "power.nugies_smp_tweaks.general.homesick.name",
-		"mod_assembler:effects": [
-			"mod_assembler:shake"
+		"assembler_core:effects": [
+			"assembler_core:shake"
 		]
 	},
 	"badges": [

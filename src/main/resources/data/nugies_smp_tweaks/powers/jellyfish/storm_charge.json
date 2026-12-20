@@ -43,7 +43,7 @@
 	},
 	"name": {
 		"translate": "power.nugies_smp_tweaks.jellyfish.storm_charge.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:electric_gradient"
 		]
 	},

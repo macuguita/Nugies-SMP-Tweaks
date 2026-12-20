@@ -2,8 +2,8 @@
 	"loading_priority": 1,
 	"name": {
 		"translate": "power.origins.translucent.name",
-		"mod_assembler:effects": [
-			"mod_assembler:fade"
+		"assembler_core:effects": [
+			"assembler_core:fade"
 		]
 	},
 	"type": "origins:model_color",

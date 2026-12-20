@@ -20,7 +20,7 @@
 	},
 	"name": {
 		"translate": "power.nugies_smp_tweaks.wither_skeleton.wither_touch.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:wither_gradient"
 		]
 	},

@@ -2,7 +2,7 @@
 	"type": "nugies_smp_tweaks:echolocation",
 	"name": {
 		"translate": "power.nugies_smp_tweaks.warden.echolocation.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:sculk_gradient"
 		]
 	},

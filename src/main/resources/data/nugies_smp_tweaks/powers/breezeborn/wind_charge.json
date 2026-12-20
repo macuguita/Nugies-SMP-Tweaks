@@ -17,7 +17,7 @@
 	},
 	"name": {
 		"translate": "power.nugies_smp_tweaks.breezeborn.wind_charge.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:breeze_gradient",
 			"nugies_smp_tweaks:wind_sway"
 		]

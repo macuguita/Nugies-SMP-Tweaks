@@ -1,7 +1,7 @@
 {
 	"name": {
 		"translate": "origin.nugies_smp_tweaks.warden.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:sculk_gradient"
 		]
 	},

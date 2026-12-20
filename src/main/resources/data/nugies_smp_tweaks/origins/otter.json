@@ -1,0 +1,25 @@
+{
+	"name": {
+		"translate": "origin.nugies_smp_tweaks.otter.name",
+		"assembler_core:effects": [
+			"nugies_smp_tweaks:river_gradient"
+		]
+	},
+	"powers": [
+		"nugies_smp_tweaks:otter/nimble_paws",
+		"nugies_smp_tweaks:otter/sleek_swimmer",
+		"nugies_smp_tweaks:otter/river_lungs",
+		"nugies_smp_tweaks:otter/belly_slide",
+		"nugies_smp_tweaks:otter/river_forager",
+		"nugies_smp_tweaks:otter/sleek_frame",
+		"nugies_smp_tweaks:otter/dense_fur"
+	],
+	"icon": {
+		"id": "minecraft:magenta_dye",
+		"components": {
+			"minecraft:custom_model_data": 1322
+		}
+	},
+	"order": 24,
+	"impact": 2
+}

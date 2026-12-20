@@ -1,7 +1,7 @@
 {
 	"name": {
 		"translate": "origin.nugies_smp_tweaks.giraffe.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:tabby_gradient"
 		]
 	},

@@ -24,7 +24,7 @@
 	},
 	"name": {
 		"translate": "power.nugies_smp_tweaks.copper_golem.magnet.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:copper_gradient"
 		]
 	},

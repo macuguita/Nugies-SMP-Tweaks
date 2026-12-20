@@ -14,7 +14,7 @@
 	},
 	"name": {
 		"translate": "power.nugies_smp_tweaks.snow_golem.cold_biomes.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:frost_gradient"
 		]
 	},

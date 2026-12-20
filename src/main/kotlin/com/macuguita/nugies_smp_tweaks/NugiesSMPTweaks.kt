@@ -11,7 +11,10 @@ import com.macuguita.nugies_smp_tweaks.registry.ModItems
 import com.macuguita.nugies_smp_tweaks.registry.ModPowerTypes
 import net.fabricmc.api.ModInitializer
 import net.minecraft.resources.ResourceLocation
+import net.minecraft.world.entity.player.Player
 import net.minecraft.world.item.Item
+import net.minecraft.world.level.block.BedBlock
+import net.minecraft.world.level.block.entity.BedBlockEntity
 import org.slf4j.Logger
 import org.slf4j.LoggerFactory
 

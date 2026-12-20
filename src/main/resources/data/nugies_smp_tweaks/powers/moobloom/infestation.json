@@ -56,7 +56,7 @@
 	},
 	"name": {
 		"translate": "power.nugies_smp_tweaks.moobloom.infestation.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:bloom_gradient"
 		]
 	},

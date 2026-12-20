@@ -2,7 +2,7 @@
 	"loading_priority": 1,
 	"name": {
 		"translate": "power.origins.launch_into_air.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:breeze_gradient",
 			"nugies_smp_tweaks:wind_sway"
 		]

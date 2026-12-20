@@ -111,7 +111,7 @@
 	},
 	"name": {
 		"translate": "power.nugies_smp_tweaks.happy_ghast.thirst.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:ghast_gradient"
 		]
 	},

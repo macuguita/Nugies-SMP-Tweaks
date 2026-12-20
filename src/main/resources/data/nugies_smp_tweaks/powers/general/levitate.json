@@ -2,7 +2,7 @@
 	"type": "nugies_smp_tweaks:hover",
 	"name": {
 		"translate": "power.nugies_smp_tweaks.general.levitate.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:float_gentle"
 		]
 	},

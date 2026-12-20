@@ -2,7 +2,7 @@
 	"loading_priority": 1,
 	"name": {
 		"translate": "power.origins.swim_speed.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:ocean_gradient"
 		]
 	},

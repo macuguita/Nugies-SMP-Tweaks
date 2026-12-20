@@ -87,6 +87,12 @@
 				"custom_model_data": 1321
 			},
 			"model": "nugies_smp_tweaks:item/sheep"
+		},
+		{
+			"predicate": {
+				"custom_model_data": 1322
+			},
+			"model": "nugies_smp_tweaks:item/otter"
 		}
 	]
 }

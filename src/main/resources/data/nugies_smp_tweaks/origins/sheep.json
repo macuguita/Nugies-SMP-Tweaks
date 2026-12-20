@@ -1,7 +1,7 @@
 {
 	"name": {
 		"translate": "origin.nugies_smp_tweaks.sheep.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:wool_gradient",
 			"nugies_smp_tweaks:float_gentle"
 		]

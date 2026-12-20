@@ -129,7 +129,7 @@
 	},
 	"name": {
 		"translate": "power.nugies_smp_tweaks.warden.sculk_dive.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:sculk_gradient"
 		]
 	},
@@ -152,7 +152,7 @@
 			"sprite": "minecraft:textures/mob_effect/speed.png",
 			"text": {
 				"translate": "badge.nugies_smp_tweaks.warden.sculk_dive.sculk",
-				"mod_assembler:effects": [
+				"assembler_core:effects": [
 					"nugies_smp_tweaks:sculk_gradient"
 				]
 			}

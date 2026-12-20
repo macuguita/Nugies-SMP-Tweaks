@@ -1,7 +1,7 @@
 {
 	"name": {
 		"translate": "power.nugies_smp_tweaks.animal.quack.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:feather_gradient"
 		]
 	},

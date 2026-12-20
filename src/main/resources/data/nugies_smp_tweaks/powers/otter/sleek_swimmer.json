@@ -1,0 +1,18 @@
+{
+	"type": "origins:attribute",
+	"modifier": {
+		"id": "*:*",
+		"attribute": "additionalentityattributes:generic.water_speed",
+		"operation": "add_multiplied_base",
+		"amount": 0.6
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/dolphins_grace.png",
+			"text": {
+				"translate": "badge.nugies_smp_tweaks.otter.sleek_swimmer.details"
+			}
+		}
+	]
+}

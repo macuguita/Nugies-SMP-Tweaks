@@ -1,8 +1,8 @@
 {
 	"name": {
 		"translate": "power.nugies_smp_tweaks.animal.transparent_crouch.name",
-		"mod_assembler:effects": [
-			"mod_assembler:fade"
+		"assembler_core:effects": [
+			"assembler_core:fade"
 		]
 	},
 	"type": "origins:model_color",

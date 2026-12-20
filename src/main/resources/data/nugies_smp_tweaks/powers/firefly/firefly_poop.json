@@ -18,7 +18,7 @@
 	},
 	"name": {
 		"translate": "power.nugies_smp_tweaks.firefly.firefly_poop.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:firefly_gradient"
 		]
 	}

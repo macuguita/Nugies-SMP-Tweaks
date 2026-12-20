@@ -211,7 +211,7 @@
 	},
 	"name": {
 		"translate": "power.nugies_smp_tweaks.piglin.golden_boost.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:gold_gradient"
 		]
 	},

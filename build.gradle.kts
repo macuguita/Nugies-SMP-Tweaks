@@ -79,7 +79,7 @@ dependencies {
 	modImplementation("net.fabricmc.fabric-api:fabric-api:${providers.gradleProperty("fabric_api_version").get()}")
     modImplementation("net.fabricmc:fabric-language-kotlin:${providers.gradleProperty("fabric_kotlin_version").get()}")
 
-    include(modApi("com.macuguita:mod_assembler-fabric:${providers.gradleProperty("mod_assembler_version").get()}")!!)
+    modApi("com.macuguita:assembler_core-fabric:${providers.gradleProperty("assembler_core_version").get()}")
 	modImplementation("io.github.apace100:origins-fabric:1.13.0-pre.4+mc.1.21.1") {
 		exclude(group = "carpet")
 		exclude(group = "net.fabricmc")

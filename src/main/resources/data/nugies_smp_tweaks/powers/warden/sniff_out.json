@@ -32,7 +32,7 @@
 	"cooldown": 1200,
 	"name": {
 		"translate": "power.nugies_smp_tweaks.warden.sniff_out.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:sculk_gradient"
 		]
 	},

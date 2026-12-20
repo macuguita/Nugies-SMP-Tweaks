@@ -48,7 +48,7 @@
 	},
 	"name": {
 		"translate": "power.nugies_smp_tweaks.jellyfish.live_wire.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:electric_gradient",
 			"nugies_smp_tweaks:jolt"
 		]

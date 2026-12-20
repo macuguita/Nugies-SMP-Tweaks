@@ -40,6 +40,7 @@
 		"java": ">=21",
 		"fabric-api": "*",
 		"origins": ">=1.13.0-",
-		"fabric-language-kotlin": "*"
+		"fabric-language-kotlin": "*",
+		"assembler_core": "*"
 	}
 }

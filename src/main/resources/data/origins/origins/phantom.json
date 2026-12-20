@@ -2,9 +2,9 @@
 	"loading_priority": 1,
 	"name": {
 		"translate": "origin.origins.phantom.name",
-		"mod_assembler:effects": [
+		"assembler_core:effects": [
 			"nugies_smp_tweaks:phantom_gradient",
-			"mod_assembler:fade"
+			"assembler_core:fade"
 		]
 	},
 	"powers": [
