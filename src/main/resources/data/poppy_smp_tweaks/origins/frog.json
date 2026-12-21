@@ -14,7 +14,7 @@
 		"poppy_smp_tweaks:frog/soft_landing"
 	],
 	"icon": {
-		"id": "minecraft:magenta_dye",
+		"id": "poppy_smp_tweaks:firefly_poop",
 		"components": {
 			"minecraft:custom_model_data": 1309
 		}

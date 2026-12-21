@@ -4,7 +4,7 @@ Extra origins and tweaks for Poppy SMP. Fabric, Minecraft 1.21.1, requires Origi
 
 ## Origins
 
-Sleeping Beauty, Warden, Whale, Jellyfish, Moobloom, Frog, Copper Golem, Snow Golem, Happy Ghastling, Breezeborn, Nether Piggy, Withered Skeleton, Firefly.
+Warden, Whale, Jellyfish, Moobloom, Frog, Copper Golem, Snow Golem, Happy Ghastling, Breezeborn, Nether Piggy, Withered Skeleton, Firefly.
 
 ## Layout
 

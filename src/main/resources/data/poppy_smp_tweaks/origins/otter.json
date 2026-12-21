@@ -15,7 +15,7 @@
 		"poppy_smp_tweaks:otter/dense_fur"
 	],
 	"icon": {
-		"id": "minecraft:magenta_dye",
+		"id": "poppy_smp_tweaks:firefly_poop",
 		"components": {
 			"minecraft:custom_model_data": 1322
 		}

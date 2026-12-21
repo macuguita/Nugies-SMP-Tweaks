@@ -12,7 +12,7 @@
 		"poppy_smp_tweaks:general/featherweight"
 	],
 	"icon": {
-		"id": "minecraft:magenta_dye",
+		"id": "poppy_smp_tweaks:firefly_poop",
 		"components": {
 			"minecraft:custom_model_data": 1321
 		}
