@@ -3,8 +3,8 @@
 	"name": {
 		"translate": "power.origins.tailwind.name",
 		"assembler_core:effects": [
-			"nugies_smp_tweaks:feather_gradient",
-			"nugies_smp_tweaks:wind_sway"
+			"poppy_smp_tweaks:feather_gradient",
+			"poppy_smp_tweaks:wind_sway"
 		]
 	},
 	"type": "origins:attribute",

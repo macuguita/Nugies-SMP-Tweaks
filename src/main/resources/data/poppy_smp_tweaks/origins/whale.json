@@ -1,0 +1,30 @@
+{
+	"name": {
+		"translate": "origin.poppy_smp_tweaks.whale.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:ocean_gradient",
+			"poppy_smp_tweaks:float_gentle"
+		]
+	},
+	"powers": [
+		"poppy_smp_tweaks:general/colossal",
+		"poppy_smp_tweaks:whale/deep_lungs",
+		"poppy_smp_tweaks:whale/blubber",
+		"poppy_smp_tweaks:whale/ocean_dweller",
+		"poppy_smp_tweaks:whale/deep_diver",
+		"poppy_smp_tweaks:whale/tail_slap",
+		"poppy_smp_tweaks:whale/whale_song",
+		"poppy_smp_tweaks:whale/filter_feeder",
+		"poppy_smp_tweaks:whale/gentle_giant",
+		"poppy_smp_tweaks:whale/too_heavy",
+		"poppy_smp_tweaks:whale/beached"
+	],
+	"icon": {
+		"id": "minecraft:magenta_dye",
+		"components": {
+			"minecraft:custom_model_data": 1311
+		}
+	},
+	"order": 4,
+	"impact": 3
+}

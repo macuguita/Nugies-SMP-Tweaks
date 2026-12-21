@@ -1,0 +1,25 @@
+{
+	"name": {
+		"translate": "origin.poppy_smp_tweaks.duck.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:feather_gradient",
+			"poppy_smp_tweaks:float_gentle"
+		]
+	},
+	"powers": [
+		"poppy_smp_tweaks:general/featherweight",
+		"poppy_smp_tweaks:animal/walk_on_water",
+		"origins:vegetarian",
+		"poppy_smp_tweaks:general/half_size",
+		"poppy_smp_tweaks:general/seven_hearts",
+		"poppy_smp_tweaks:animal/quack"
+	],
+	"icon": {
+		"id": "minecraft:magenta_dye",
+		"components": {
+			"minecraft:custom_model_data": 1314
+		}
+	},
+	"order": 16,
+	"impact": 2
+}

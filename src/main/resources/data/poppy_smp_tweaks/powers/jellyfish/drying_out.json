@@ -1,0 +1,176 @@
+{
+	"type": "origins:multiple",
+	"limp": {
+		"type": "origins:conditioned_attribute",
+		"modifier": {
+			"id": "*:*",
+			"attribute": "minecraft:generic.movement_speed",
+			"operation": "add_multiplied_total",
+			"amount": -0.3
+		},
+		"tick_rate": 10,
+		"condition": {
+			"type": "origins:all_of",
+			"conditions": [
+				{
+					"type": "origins:fluid_height",
+					"fluid": "minecraft:water",
+					"comparison": ">",
+					"compare_to": 0,
+					"inverted": true
+				},
+				{
+					"type": "origins:in_rain",
+					"inverted": true
+				}
+			]
+		}
+	},
+	"soft": {
+		"type": "origins:modify_damage_taken",
+		"modifier": {
+			"operation": "multiply_base_multiplicative",
+			"amount": 0.25
+		},
+		"condition": {
+			"type": "origins:all_of",
+			"conditions": [
+				{
+					"type": "origins:fluid_height",
+					"fluid": "minecraft:water",
+					"comparison": ">",
+					"compare_to": 0,
+					"inverted": true
+				},
+				{
+					"type": "origins:in_rain",
+					"inverted": true
+				}
+			]
+		}
+	},
+	"dryness": {
+		"type": "origins:resource",
+		"min": 0,
+		"max": 150,
+		"hud_render": {
+			"should_render": true,
+			"sprite_location": "origins:textures/gui/resource_bar.png",
+			"bar_index": 1,
+			"condition": {
+				"type": "origins:resource",
+				"resource": "*:*_dryness",
+				"comparison": ">",
+				"compare_to": 0
+			}
+		}
+	},
+	"drying": {
+		"type": "origins:action_over_time",
+		"interval": 20,
+		"condition": {
+			"type": "origins:all_of",
+			"conditions": [
+				{
+					"type": "origins:fluid_height",
+					"fluid": "minecraft:water",
+					"comparison": ">",
+					"compare_to": 0,
+					"inverted": true
+				},
+				{
+					"type": "origins:in_rain",
+					"inverted": true
+				}
+			]
+		},
+		"entity_action": {
+			"type": "origins:change_resource",
+			"resource": "*:*_dryness",
+			"change": 1
+		}
+	},
+	"soaking": {
+		"type": "origins:action_over_time",
+		"interval": 20,
+		"condition": {
+			"type": "origins:any_of",
+			"conditions": [
+				{
+					"type": "origins:fluid_height",
+					"fluid": "minecraft:water",
+					"comparison": ">",
+					"compare_to": 0
+				},
+				{
+					"type": "origins:in_rain"
+				}
+			]
+		},
+		"entity_action": {
+			"type": "origins:change_resource",
+			"resource": "*:*_dryness",
+			"change": 0,
+			"operation": "set"
+		}
+	},
+	"parched": {
+		"type": "origins:action_over_time",
+		"interval": 40,
+		"condition": {
+			"type": "origins:all_of",
+			"conditions": [
+				{
+					"type": "origins:all_of",
+					"conditions": [
+						{
+							"type": "origins:fluid_height",
+							"fluid": "minecraft:water",
+							"comparison": ">",
+							"compare_to": 0,
+							"inverted": true
+						},
+						{
+							"type": "origins:in_rain",
+							"inverted": true
+						}
+					]
+				},
+				{
+					"type": "origins:resource",
+					"resource": "*:*_dryness",
+					"comparison": ">=",
+					"compare_to": 150
+				}
+			]
+		},
+		"entity_action": {
+			"type": "origins:damage",
+			"amount": 1.0,
+			"damage_type": "minecraft:dry_out"
+		}
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/slowness.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.jellyfish.drying_out.slow"
+			}
+		},
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/instant_damage.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.jellyfish.drying_out.damage"
+			}
+		},
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/wither.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.jellyfish.drying_out.dry"
+			}
+		}
+	]
+}

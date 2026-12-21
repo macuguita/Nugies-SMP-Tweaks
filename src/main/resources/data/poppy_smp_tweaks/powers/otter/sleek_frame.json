@@ -1,0 +1,44 @@
+{
+	"type": "origins:multiple",
+	"size": {
+		"type": "origins:attribute",
+		"modifiers": [
+			{
+				"id": "*:*",
+				"attribute": "minecraft:generic.scale",
+				"operation": "add_multiplied_total",
+				"amount": -0.2
+			},
+			{
+				"id": "*:*",
+				"attribute": "minecraft:player.block_interaction_range",
+				"operation": "add_multiplied_total",
+				"amount": -0.05
+			},
+			{
+				"id": "*:*",
+				"attribute": "minecraft:player.entity_interaction_range",
+				"operation": "add_multiplied_total",
+				"amount": -0.05
+			}
+		]
+	},
+	"hearts": {
+		"type": "origins:attribute",
+		"modifier": {
+			"id": "*:*",
+			"attribute": "minecraft:generic.max_health",
+			"operation": "add_value",
+			"amount": -4.0
+		}
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/weakness.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.otter.sleek_frame.details"
+			}
+		}
+	]
+}

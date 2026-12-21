@@ -1,0 +1,19 @@
+{
+	"name": {
+		"translate": "power.poppy_smp_tweaks.animal.transparent.name",
+		"assembler_core:effects": [
+			"assembler_core:fade"
+		]
+	},
+	"type": "origins:model_color",
+	"alpha": 0.2,
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/invisibility.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.animal.transparent.details"
+			}
+		}
+	]
+}

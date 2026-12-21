@@ -1,0 +1,30 @@
+{
+	"type": "origins:action_over_time",
+	"interval": 100,
+	"condition": {
+		"type": "origins:biome",
+		"condition": {
+			"type": "origins:precipitation",
+			"precipitation": "snow"
+		}
+	},
+	"entity_action": {
+		"type": "origins:heal",
+		"amount": 1
+	},
+	"name": {
+		"translate": "power.poppy_smp_tweaks.snow_golem.cold_biomes.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:frost_gradient"
+		]
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/regeneration.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.snow_golem.cold_biomes.details"
+			}
+		}
+	]
+}

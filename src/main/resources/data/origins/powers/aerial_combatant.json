@@ -3,7 +3,7 @@
 	"name": {
 		"translate": "power.origins.aerial_combatant.name",
 		"assembler_core:effects": [
-			"nugies_smp_tweaks:breeze_gradient"
+			"poppy_smp_tweaks:breeze_gradient"
 		]
 	},
 	"type": "origins:modify_damage_dealt",

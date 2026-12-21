@@ -1,0 +1,22 @@
+{
+	"name": {
+		"translate": "origin.poppy_smp_tweaks.moobloom.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:bloom_gradient"
+		]
+	},
+	"powers": [
+		"poppy_smp_tweaks:moobloom/stew",
+		"poppy_smp_tweaks:moobloom/flower_power",
+		"poppy_smp_tweaks:moobloom/infestation",
+		"poppy_smp_tweaks:moobloom/shedding",
+		"poppy_smp_tweaks:general/insomnia",
+		"origins:vegetarian",
+		"poppy_smp_tweaks:moobloom/color_blindness"
+	],
+	"icon": {
+		"id": "minecraft:dandelion"
+	},
+	"order": 6,
+	"impact": 2
+}

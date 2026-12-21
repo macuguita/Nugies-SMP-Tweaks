@@ -1,0 +1,104 @@
+{
+	"type": "origins:active_self",
+	"key": {
+		"key": "key.origins.primary_active",
+		"continuous": false
+	},
+	"cooldown": 600,
+	"hud_render": {
+		"should_render": true,
+		"sprite_location": "origins:textures/gui/community/spiderkolo/resource_bar_03.png",
+		"bar_index": 13
+	},
+	"entity_action": {
+		"type": "origins:and",
+		"actions": [
+			{
+				"type": "poppy_smp_tweaks:sniff",
+				"radius": 48,
+				"duration": 200
+			},
+			{
+				"type": "origins:play_sound",
+				"sound": "minecraft:block.conduit.activate",
+				"volume": 2.0,
+				"pitch": 0.5
+			},
+			{
+				"type": "origins:play_sound",
+				"sound": "minecraft:entity.dolphin.ambient_water",
+				"volume": 2.0,
+				"pitch": 0.5
+			},
+			{
+				"type": "origins:area_of_effect",
+				"radius": 16,
+				"bientity_condition": {
+					"type": "origins:target_condition",
+					"condition": {
+						"type": "origins:entity_type",
+						"entity_type": "minecraft:player"
+					}
+				},
+				"bientity_action": {
+					"type": "origins:target_action",
+					"action": {
+						"type": "origins:apply_effect",
+						"effects": [
+							{
+								"id": "minecraft:dolphins_grace",
+								"duration": 600,
+								"ambient": true,
+								"show_particles": false,
+								"show_icon": true
+							},
+							{
+								"id": "minecraft:water_breathing",
+								"duration": 600,
+								"ambient": true,
+								"show_particles": false,
+								"show_icon": true
+							}
+						]
+					}
+				}
+			}
+		]
+	},
+	"name": {
+		"translate": "power.poppy_smp_tweaks.whale.whale_song.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:ocean_gradient",
+			"poppy_smp_tweaks:float_gentle"
+		]
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/badge/active.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.whale.whale_song.keybind",
+				"with": [
+					{
+						"keybind": "key.origins.primary_active",
+						"color": "aqua"
+					}
+				]
+			}
+		},
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/conduit_power.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.whale.whale_song.bless"
+			}
+		},
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/glowing.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.whale.whale_song.reveal"
+			}
+		}
+	]
+}

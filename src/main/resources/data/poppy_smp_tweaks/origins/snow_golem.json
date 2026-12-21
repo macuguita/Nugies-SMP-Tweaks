@@ -1,0 +1,22 @@
+{
+	"name": {
+		"translate": "origin.poppy_smp_tweaks.snow_golem.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:frost_gradient"
+		]
+	},
+	"powers": [
+		"origins:water_vulnerability",
+		"poppy_smp_tweaks:snow_golem/melting",
+		"poppy_smp_tweaks:snow_golem/hot_biomes",
+		"poppy_smp_tweaks:snow_golem/cold_biomes",
+		"poppy_smp_tweaks:snow_golem/snowballs",
+		"poppy_smp_tweaks:snow_golem/eat_snow",
+		"poppy_smp_tweaks:snow_golem/snow_walker"
+	],
+	"icon": {
+		"id": "minecraft:snowball"
+	},
+	"order": 9,
+	"impact": 3
+}

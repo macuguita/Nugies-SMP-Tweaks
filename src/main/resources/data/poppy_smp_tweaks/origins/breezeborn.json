@@ -1,0 +1,24 @@
+{
+	"name": {
+		"translate": "origin.poppy_smp_tweaks.breezeborn.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:breeze_gradient",
+			"poppy_smp_tweaks:wind_sway"
+		]
+	},
+	"powers": [
+		"poppy_smp_tweaks:breezeborn/wind_charge",
+		"origins:fall_immunity",
+		"poppy_smp_tweaks:breezeborn/like_air",
+		"origins:sprint_jump",
+		"poppy_smp_tweaks:general/insomnia",
+		"poppy_smp_tweaks:breezeborn/vulnerable",
+		"poppy_smp_tweaks:general/eight_hearts",
+		"poppy_smp_tweaks:breezeborn/gusts"
+	],
+	"icon": {
+		"id": "minecraft:wind_charge"
+	},
+	"order": 11,
+	"impact": 2
+}

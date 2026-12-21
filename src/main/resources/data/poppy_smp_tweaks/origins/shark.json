@@ -1,0 +1,22 @@
+{
+	"name": {
+		"translate": "origin.poppy_smp_tweaks.shark.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:ocean_gradient"
+		]
+	},
+	"powers": [
+		"poppy_smp_tweaks:general/fifteen_hearts",
+		"poppy_smp_tweaks:animal/attack_damage",
+		"origins:carnivore",
+		"origins:water_breathing"
+	],
+	"icon": {
+		"id": "minecraft:magenta_dye",
+		"components": {
+			"minecraft:custom_model_data": 1320
+		}
+	},
+	"order": 22,
+	"impact": 3
+}

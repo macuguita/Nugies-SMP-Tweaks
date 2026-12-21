@@ -1,0 +1,18 @@
+{
+	"type": "origins:modify_falling",
+	"velocity": 0.02,
+	"take_fall_damage": false,
+	"condition": {
+		"type": "origins:sneaking",
+		"inverted": true
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/slow_falling.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.jellyfish.drift.details"
+			}
+		}
+	]
+}

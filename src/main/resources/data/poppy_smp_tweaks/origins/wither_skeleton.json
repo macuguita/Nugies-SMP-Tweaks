@@ -1,0 +1,22 @@
+{
+	"name": {
+		"translate": "origin.poppy_smp_tweaks.wither_skeleton.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:wither_gradient"
+		]
+	},
+	"powers": [
+		"poppy_smp_tweaks:general/tall",
+		"origins:nether_spawn",
+		"poppy_smp_tweaks:general/homesick",
+		"origins:water_vulnerability",
+		"origins:fire_immunity",
+		"poppy_smp_tweaks:wither_skeleton/wither_immunity",
+		"poppy_smp_tweaks:wither_skeleton/wither_touch"
+	],
+	"icon": {
+		"id": "minecraft:wither_skeleton_skull"
+	},
+	"order": 13,
+	"impact": 3
+}

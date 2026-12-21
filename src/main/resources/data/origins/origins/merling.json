@@ -3,8 +3,8 @@
 	"name": {
 		"translate": "origin.origins.merling.name",
 		"assembler_core:effects": [
-			"nugies_smp_tweaks:ocean_gradient",
-			"nugies_smp_tweaks:float_gentle"
+			"poppy_smp_tweaks:ocean_gradient",
+			"poppy_smp_tweaks:float_gentle"
 		]
 	},
 	"powers": [

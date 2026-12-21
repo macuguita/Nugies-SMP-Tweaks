@@ -1,0 +1,76 @@
+{
+	"type": "origins:multiple",
+	"cold_coat": {
+		"type": "origins:modify_type_tag",
+		"tag": "minecraft:freeze_immune_entity_types"
+	},
+	"flammable": {
+		"type": "origins:modify_damage_taken",
+		"damage_condition": {
+			"type": "origins:in_tag",
+			"tag": "minecraft:is_fire"
+		},
+		"modifier": {
+			"operation": "multiply_base_multiplicative",
+			"amount": 0.5
+		}
+	},
+	"overheat": {
+		"type": "origins:conditioned_attribute",
+		"tick_rate": 10,
+		"condition": {
+			"type": "origins:all_of",
+			"conditions": [
+				{
+					"type": "origins:biome",
+					"condition": {
+						"type": "origins:temperature",
+						"comparison": ">=",
+						"compare_to": 1.5
+					}
+				},
+				{
+					"type": "origins:fluid_height",
+					"fluid": "minecraft:water",
+					"comparison": ">",
+					"compare_to": 0,
+					"inverted": true
+				},
+				{
+					"type": "origins:in_rain",
+					"inverted": true
+				}
+			]
+		},
+		"modifiers": [
+			{
+				"id": "*:*",
+				"attribute": "minecraft:generic.movement_speed",
+				"operation": "add_multiplied_total",
+				"amount": -0.3
+			},
+			{
+				"id": "*:*",
+				"attribute": "minecraft:generic.attack_damage",
+				"operation": "add_multiplied_total",
+				"amount": -0.15
+			}
+		]
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/badge/info.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.otter.dense_fur.cold"
+			}
+		},
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/community/silent/badge/icons/sun_icon.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.otter.dense_fur.heat"
+			}
+		}
+	]
+}

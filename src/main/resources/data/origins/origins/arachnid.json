@@ -3,7 +3,7 @@
 	"name": {
 		"translate": "origin.origins.arachnid.name",
 		"assembler_core:effects": [
-			"nugies_smp_tweaks:crimson_web_gradient"
+			"poppy_smp_tweaks:crimson_web_gradient"
 		]
 	},
 	"powers": [

@@ -1,0 +1,13 @@
+{
+	"type": "origins:prevent_game_event",
+	"event_tag": "minecraft:vibrations",
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/badge/info.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.warden.silent_steps.details"
+			}
+		}
+	]
+}

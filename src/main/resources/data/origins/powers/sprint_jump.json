@@ -3,8 +3,8 @@
 	"name": {
 		"translate": "power.origins.sprint_jump.name",
 		"assembler_core:effects": [
-			"nugies_smp_tweaks:tabby_gradient",
-			"nugies_smp_tweaks:float_gentle"
+			"poppy_smp_tweaks:tabby_gradient",
+			"poppy_smp_tweaks:float_gentle"
 		]
 	},
 	"type": "origins:modify_jump",

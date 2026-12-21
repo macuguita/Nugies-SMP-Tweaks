@@ -3,7 +3,7 @@
 	"name": {
 		"translate": "origin.origins.phantom.name",
 		"assembler_core:effects": [
-			"nugies_smp_tweaks:phantom_gradient",
+			"poppy_smp_tweaks:phantom_gradient",
 			"assembler_core:fade"
 		]
 	},

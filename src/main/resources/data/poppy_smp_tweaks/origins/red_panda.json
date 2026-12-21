@@ -1,0 +1,23 @@
+{
+	"name": {
+		"translate": "origin.poppy_smp_tweaks.red_panda.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:tabby_gradient"
+		]
+	},
+	"powers": [
+		"poppy_smp_tweaks:general/half_size",
+		"poppy_smp_tweaks:general/night_vision",
+		"origins:carnivore",
+		"poppy_smp_tweaks:animal/red_panda_strong",
+		"origins:climbing"
+	],
+	"icon": {
+		"id": "minecraft:magenta_dye",
+		"components": {
+			"minecraft:custom_model_data": 1319
+		}
+	},
+	"order": 21,
+	"impact": 2
+}

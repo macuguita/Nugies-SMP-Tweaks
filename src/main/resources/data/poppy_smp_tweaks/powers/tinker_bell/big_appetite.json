@@ -1,0 +1,16 @@
+{
+	"type": "origins:modify_exhaustion",
+	"modifier": {
+		"operation": "multiply_base_multiplicative",
+		"amount": 1.0
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/hunger.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.tinker_bell.big_appetite.details"
+			}
+		}
+	]
+}

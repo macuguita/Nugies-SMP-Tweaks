@@ -1,0 +1,45 @@
+{
+	"type": "origins:multiple",
+	"speed": {
+		"type": "origins:attribute",
+		"modifier": {
+			"id": "*:*",
+			"attribute": "additionalentityattributes:generic.water_speed",
+			"operation": "add_multiplied_base",
+			"amount": 1.5
+		}
+	},
+	"movement": {
+		"type": "origins:like_water"
+	},
+	"vision": {
+		"type": "origins:water_vision"
+	},
+	"mining": {
+		"type": "origins:conditioned_attribute",
+		"modifier": {
+			"id": "*:*",
+			"attribute": "minecraft:player.submerged_mining_speed",
+			"operation": "add_multiplied_total",
+			"amount": 4.0
+		},
+		"tick_rate": 10,
+		"condition": {
+			"type": "origins:submerged_in",
+			"fluid": "minecraft:water"
+		}
+	},
+	"aquatic": {
+		"type": "origins:modify_type_tag",
+		"tag": "minecraft:aquatic"
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/dolphins_grace.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.whale.ocean_dweller.details"
+			}
+		}
+	]
+}

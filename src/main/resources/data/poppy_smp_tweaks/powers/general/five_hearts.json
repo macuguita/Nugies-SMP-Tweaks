@@ -1,0 +1,19 @@
+{
+	"type": "origins:attribute",
+	"modifier": {
+		"id": "*:*",
+		"attribute": "minecraft:generic.max_health",
+		"operation": "add_value",
+		"amount": -10
+	},
+	"update_health": true,
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/instant_damage.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.general.five_hearts.details"
+			}
+		}
+	]
+}

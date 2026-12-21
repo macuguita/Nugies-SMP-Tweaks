@@ -1,0 +1,18 @@
+{
+	"type": "origins:attribute",
+	"modifier": {
+		"id": "*:*",
+		"attribute": "minecraft:generic.movement_speed",
+		"operation": "add_multiplied_base",
+		"amount": 0.2
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/speed.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.otter.nimble_paws.details"
+			}
+		}
+	]
+}

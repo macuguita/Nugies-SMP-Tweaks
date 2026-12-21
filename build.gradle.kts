@@ -72,7 +72,7 @@ loom {
 	splitEnvironmentSourceSets()
 
 	mods {
-		register("nugies_smp_tweaks") {
+		register("poppy_smp_tweaks") {
 			sourceSet(sourceSets.main.get())
 			sourceSet(sourceSets.getByName("client"))
 		}

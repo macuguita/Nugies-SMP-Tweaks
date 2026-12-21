@@ -3,8 +3,8 @@
 	"name": {
 		"translate": "power.origins.launch_into_air.name",
 		"assembler_core:effects": [
-			"nugies_smp_tweaks:breeze_gradient",
-			"nugies_smp_tweaks:wind_sway"
+			"poppy_smp_tweaks:breeze_gradient",
+			"poppy_smp_tweaks:wind_sway"
 		]
 	},
 	"type": "origins:launch",
@@ -24,7 +24,7 @@
 			"type": "origins:tooltip",
 			"sprite": "origins:textures/gui/badge/active.png",
 			"text": {
-				"translate": "badge.nugies_smp_tweaks.origins.launch_into_air.keybind",
+				"translate": "badge.poppy_smp_tweaks.origins.launch_into_air.keybind",
 				"with": [
 					{
 						"keybind": "key.origins.primary_active",

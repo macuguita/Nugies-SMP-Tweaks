@@ -1,0 +1,22 @@
+{
+	"name": {
+		"translate": "origin.poppy_smp_tweaks.sheep.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:wool_gradient",
+			"poppy_smp_tweaks:float_gentle"
+		]
+	},
+	"powers": [
+		"origins:vegetarian",
+		"poppy_smp_tweaks:general/half_size",
+		"poppy_smp_tweaks:general/featherweight"
+	],
+	"icon": {
+		"id": "minecraft:magenta_dye",
+		"components": {
+			"minecraft:custom_model_data": 1321
+		}
+	},
+	"order": 23,
+	"impact": 1
+}

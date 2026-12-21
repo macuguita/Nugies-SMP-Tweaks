@@ -1,0 +1,23 @@
+{
+	"name": {
+		"translate": "origin.poppy_smp_tweaks.piglin.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:gold_gradient"
+		]
+	},
+	"powers": [
+		"poppy_smp_tweaks:piglin/golden_boost",
+		"poppy_smp_tweaks:piglin/crossbow_master",
+		"poppy_smp_tweaks:piglin/neutrality",
+		"origins:nether_spawn",
+		"poppy_smp_tweaks:general/homesick",
+		"poppy_smp_tweaks:piglin/golden_gluttony",
+		"poppy_smp_tweaks:general/eight_hearts",
+		"poppy_smp_tweaks:piglin/soul_spooked"
+	],
+	"icon": {
+		"id": "minecraft:golden_sword"
+	},
+	"order": 12,
+	"impact": 2
+}

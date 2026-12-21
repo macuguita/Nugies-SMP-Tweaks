@@ -1,6 +1,6 @@
-# Nugies SMP Tweaks
+# Poppy SMP Tweaks
 
-Extra origins and tweaks for Nugies SMP. Fabric, Minecraft 1.21.1, requires Origins 1.13.
+Extra origins and tweaks for Poppy SMP. Fabric, Minecraft 1.21.1, requires Origins 1.13.
 
 ## Origins
 
@@ -12,9 +12,9 @@ All paths are under `src/`.
 
 | Path | Contents |
 |---|---|
-| `main/resources/data/nugies_smp_tweaks/origins` | One file per origin |
-| `main/resources/data/nugies_smp_tweaks/powers/<origin>` | That origin's powers |
-| `main/resources/data/nugies_smp_tweaks/powers/general` | Powers shared by several origins |
+| `main/resources/data/poppy_smp_tweaks/origins` | One file per origin |
+| `main/resources/data/poppy_smp_tweaks/powers/<origin>` | That origin's powers |
+| `main/resources/data/poppy_smp_tweaks/powers/general` | Powers shared by several origins |
 | `main/kotlin/com/macuguita/power` | Custom power types used by more than one origin |
 | `main/kotlin/com/macuguita/<feature>` | Code for one feature (echolocation, firefly, jellyfish, whale) |
 

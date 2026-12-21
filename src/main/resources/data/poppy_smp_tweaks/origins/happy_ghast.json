@@ -1,0 +1,20 @@
+{
+	"name": {
+		"translate": "origin.poppy_smp_tweaks.happy_ghast.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:ghast_gradient",
+			"poppy_smp_tweaks:float_gentle"
+		]
+	},
+	"powers": [
+		"poppy_smp_tweaks:general/eight_hearts",
+		"poppy_smp_tweaks:general/huge",
+		"poppy_smp_tweaks:general/levitate",
+		"poppy_smp_tweaks:happy_ghast/thirst"
+	],
+	"icon": {
+		"id": "minecraft:ghast_tear"
+	},
+	"order": 10,
+	"impact": 3
+}

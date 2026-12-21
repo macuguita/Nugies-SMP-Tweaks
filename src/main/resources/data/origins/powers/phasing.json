@@ -3,7 +3,7 @@
 	"name": {
 		"translate": "power.origins.phasing.name",
 		"assembler_core:effects": [
-			"nugies_smp_tweaks:phantom_gradient"
+			"poppy_smp_tweaks:phantom_gradient"
 		]
 	},
 	"type": "origins:phasing",

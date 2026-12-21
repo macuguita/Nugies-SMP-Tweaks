@@ -1,0 +1,25 @@
+{
+	"name": {
+		"translate": "origin.poppy_smp_tweaks.otter.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:river_gradient"
+		]
+	},
+	"powers": [
+		"poppy_smp_tweaks:otter/nimble_paws",
+		"poppy_smp_tweaks:otter/sleek_swimmer",
+		"poppy_smp_tweaks:otter/river_lungs",
+		"poppy_smp_tweaks:otter/belly_slide",
+		"poppy_smp_tweaks:otter/river_forager",
+		"poppy_smp_tweaks:otter/sleek_frame",
+		"poppy_smp_tweaks:otter/dense_fur"
+	],
+	"icon": {
+		"id": "minecraft:magenta_dye",
+		"components": {
+			"minecraft:custom_model_data": 1322
+		}
+	},
+	"order": 24,
+	"impact": 2
+}

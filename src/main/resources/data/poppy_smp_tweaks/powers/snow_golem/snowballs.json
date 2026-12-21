@@ -1,0 +1,31 @@
+{
+	"type": "origins:fire_projectile",
+	"entity_type": "minecraft:snowball",
+	"key": {
+		"key": "key.origins.primary_active",
+		"continuous": true
+	},
+	"cooldown": 20,
+	"sound": "minecraft:entity.snowball.throw",
+	"name": {
+		"translate": "power.poppy_smp_tweaks.snow_golem.snowballs.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:frost_gradient"
+		]
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/badge/active.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.snow_golem.snowballs.keybind",
+				"with": [
+					{
+						"keybind": "key.origins.primary_active",
+						"color": "aqua"
+					}
+				]
+			}
+		}
+	]
+}

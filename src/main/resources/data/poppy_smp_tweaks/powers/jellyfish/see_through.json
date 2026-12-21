@@ -1,0 +1,13 @@
+{
+	"type": "origins:model_color",
+	"red": 1.0,
+	"green": 1.0,
+	"blue": 1.0,
+	"alpha": 0.55,
+	"name": {
+		"translate": "power.poppy_smp_tweaks.jellyfish.see_through.name",
+		"assembler_core:effects": [
+			"assembler_core:fade"
+		]
+	}
+}

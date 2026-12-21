@@ -1,0 +1,21 @@
+{
+	"name": {
+		"translate": "origin.poppy_smp_tweaks.lizard.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:meadow_gradient"
+		]
+	},
+	"powers": [
+		"poppy_smp_tweaks:animal/lizard_climb",
+		"origins:vegetarian",
+		"poppy_smp_tweaks:animal/heal_in_daylight"
+	],
+	"icon": {
+		"id": "minecraft:magenta_dye",
+		"components": {
+			"minecraft:custom_model_data": 1318
+		}
+	},
+	"order": 20,
+	"impact": 2
+}

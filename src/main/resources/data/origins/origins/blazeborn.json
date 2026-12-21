@@ -3,7 +3,7 @@
 	"name": {
 		"translate": "origin.origins.blazeborn.name",
 		"assembler_core:effects": [
-			"nugies_smp_tweaks:flame_gradient"
+			"poppy_smp_tweaks:flame_gradient"
 		]
 	},
 	"powers": [

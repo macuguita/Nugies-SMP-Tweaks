@@ -1,0 +1,21 @@
+{
+	"name": {
+		"translate": "origin.poppy_smp_tweaks.caffeine_addict.name",
+		"assembler_core:effects": [
+			"assembler_core:shake"
+		]
+	},
+	"powers": [
+		"poppy_smp_tweaks:caffeine_addict/jittery",
+		"poppy_smp_tweaks:caffeine_addict/wired",
+		"poppy_smp_tweaks:caffeine_addict/caffeine_rush",
+		"poppy_smp_tweaks:general/insomnia",
+		"poppy_smp_tweaks:general/eight_hearts"
+	],
+	"icon": {
+		"id": "minecraft:cocoa_beans"
+	},
+	"order": 26,
+	"impact": 2,
+	"unchoosable": true
+}

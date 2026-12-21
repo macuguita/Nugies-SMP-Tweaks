@@ -1,0 +1,20 @@
+{
+	"required": true,
+	"package": "com.macuguita.poppy_smp_tweaks.client.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"EntityMixin",
+		"ItemInHandRendererMixin",
+		"LevelRendererAccessor",
+		"LevelRendererMixin",
+		"LivingEntityRendererMixin",
+		"MinecraftMixin",
+		"PostChainAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

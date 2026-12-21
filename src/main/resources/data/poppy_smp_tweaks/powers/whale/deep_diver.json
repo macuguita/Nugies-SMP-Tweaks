@@ -1,0 +1,82 @@
+{
+	"type": "origins:multiple",
+	"sight": {
+		"type": "origins:night_vision",
+		"strength": 1.0,
+		"condition": {
+			"type": "origins:all_of",
+			"conditions": [
+				{
+					"type": "origins:submerged_in",
+					"fluid": "minecraft:water"
+				},
+				{
+					"type": "origins:predicate",
+					"predicate": "poppy_smp_tweaks:whale/below_y50"
+				}
+			]
+		}
+	},
+	"pressure": {
+		"type": "origins:modify_damage_taken",
+		"modifier": {
+			"operation": "multiply_base_multiplicative",
+			"amount": -0.15
+		},
+		"condition": {
+			"type": "origins:all_of",
+			"conditions": [
+				{
+					"type": "origins:submerged_in",
+					"fluid": "minecraft:water"
+				},
+				{
+					"type": "origins:predicate",
+					"predicate": "poppy_smp_tweaks:whale/below_y50"
+				}
+			]
+		}
+	},
+	"abyss": {
+		"type": "origins:modify_damage_taken",
+		"modifier": {
+			"operation": "multiply_base_multiplicative",
+			"amount": -0.15
+		},
+		"condition": {
+			"type": "origins:all_of",
+			"conditions": [
+				{
+					"type": "origins:submerged_in",
+					"fluid": "minecraft:water"
+				},
+				{
+					"type": "origins:predicate",
+					"predicate": "poppy_smp_tweaks:whale/below_y30"
+				}
+			]
+		}
+	},
+	"name": {
+		"translate": "power.poppy_smp_tweaks.whale.deep_diver.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:ocean_gradient"
+		]
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/night_vision.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.whale.deep_diver.shallow"
+			}
+		},
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/resistance.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.whale.deep_diver.abyss"
+			}
+		}
+	]
+}

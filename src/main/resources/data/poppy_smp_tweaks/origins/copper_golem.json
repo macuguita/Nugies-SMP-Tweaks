@@ -1,0 +1,19 @@
+{
+	"name": {
+		"translate": "origin.poppy_smp_tweaks.copper_golem.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:copper_gradient"
+		]
+	},
+	"powers": [
+		"poppy_smp_tweaks:general/short",
+		"poppy_smp_tweaks:copper_golem/eat_copper",
+		"poppy_smp_tweaks:copper_golem/magnet",
+		"poppy_smp_tweaks:copper_golem/lightning_rod"
+	],
+	"icon": {
+		"id": "minecraft:copper_ingot"
+	},
+	"order": 8,
+	"impact": 1
+}

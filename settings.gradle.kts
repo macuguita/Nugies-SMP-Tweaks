@@ -14,4 +14,4 @@ pluginManagement {
 }
 
 // Should match your modid
-rootProject.name = "nugies_smp_tweaks"
+rootProject.name = "poppy_smp_tweaks"

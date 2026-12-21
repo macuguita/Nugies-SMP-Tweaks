@@ -1,0 +1,22 @@
+{
+	"name": {
+		"translate": "origin.poppy_smp_tweaks.gecko.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:pond_gradient",
+			"assembler_core:fade"
+		]
+	},
+	"powers": [
+		"poppy_smp_tweaks:general/half_size",
+		"poppy_smp_tweaks:animal/transparent",
+		"poppy_smp_tweaks:general/seven_hearts"
+	],
+	"icon": {
+		"id": "minecraft:magenta_dye",
+		"components": {
+			"minecraft:custom_model_data": 1315
+		}
+	},
+	"order": 17,
+	"impact": 1
+}

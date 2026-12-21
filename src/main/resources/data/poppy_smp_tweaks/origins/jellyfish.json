@@ -1,0 +1,32 @@
+{
+	"name": {
+		"translate": "origin.poppy_smp_tweaks.jellyfish.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:electric_gradient",
+			"poppy_smp_tweaks:float_gentle"
+		]
+	},
+	"powers": [
+		"poppy_smp_tweaks:general/half_size",
+		"poppy_smp_tweaks:general/seven_hearts",
+		"poppy_smp_tweaks:jellyfish/see_through",
+		"poppy_smp_tweaks:jellyfish/gills",
+		"poppy_smp_tweaks:jellyfish/drying_out",
+		"poppy_smp_tweaks:jellyfish/drift",
+		"poppy_smp_tweaks:general/levitate",
+		"poppy_smp_tweaks:jellyfish/stinger",
+		"poppy_smp_tweaks:jellyfish/live_wire",
+		"poppy_smp_tweaks:jellyfish/zap",
+		"poppy_smp_tweaks:jellyfish/storm_charge",
+		"poppy_smp_tweaks:jellyfish/shock_proof",
+		"poppy_smp_tweaks:jellyfish/static"
+	],
+	"icon": {
+		"id": "minecraft:magenta_dye",
+		"components": {
+			"minecraft:custom_model_data": 1310
+		}
+	},
+	"order": 5,
+	"impact": 2
+}

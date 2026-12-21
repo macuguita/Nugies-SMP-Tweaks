@@ -1,0 +1,21 @@
+{
+	"name": {
+		"translate": "origin.poppy_smp_tweaks.firefly.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:firefly_gradient",
+			"poppy_smp_tweaks:float_gentle"
+		]
+	},
+	"powers": [
+		"poppy_smp_tweaks:general/half_size",
+		"poppy_smp_tweaks:firefly/firefly_poop",
+		"poppy_smp_tweaks:general/levitate",
+		"poppy_smp_tweaks:general/six_hearts",
+		"poppy_smp_tweaks:firefly/hard_to_see"
+	],
+	"icon": {
+		"id": "poppy_smp_tweaks:firefly_poop"
+	},
+	"order": 14,
+	"impact": 2
+}

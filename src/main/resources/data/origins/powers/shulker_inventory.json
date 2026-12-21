@@ -3,7 +3,7 @@
 	"name": {
 		"translate": "power.origins.shulker_inventory.name",
 		"assembler_core:effects": [
-			"nugies_smp_tweaks:shulk_gradient"
+			"poppy_smp_tweaks:shulk_gradient"
 		]
 	},
 	"type": "origins:inventory",
@@ -18,7 +18,7 @@
 			"type": "origins:tooltip",
 			"sprite": "origins:textures/gui/badge/active.png",
 			"text": {
-				"translate": "badge.nugies_smp_tweaks.origins.shulker_inventory.keybind",
+				"translate": "badge.poppy_smp_tweaks.origins.shulker_inventory.keybind",
 				"with": [
 					{
 						"keybind": "key.origins.primary_active",

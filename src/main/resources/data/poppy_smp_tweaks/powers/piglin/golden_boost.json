@@ -1,0 +1,234 @@
+{
+	"type": "origins:multiple",
+	"head": {
+		"type": "origins:conditioned_attribute",
+		"tick_rate": 10,
+		"condition": {
+			"type": "origins:equipped_item",
+			"equipment_slot": "head",
+			"item_condition": {
+				"type": "origins:ingredient",
+				"ingredient": {
+					"item": "minecraft:golden_helmet"
+				}
+			}
+		},
+		"modifier": {
+			"id": "*:*",
+			"attribute": "minecraft:generic.armor",
+			"operation": "add_value",
+			"amount": 1
+		}
+	},
+	"chest": {
+		"type": "origins:conditioned_attribute",
+		"tick_rate": 10,
+		"condition": {
+			"type": "origins:equipped_item",
+			"equipment_slot": "chest",
+			"item_condition": {
+				"type": "origins:ingredient",
+				"ingredient": {
+					"item": "minecraft:golden_chestplate"
+				}
+			}
+		},
+		"modifier": {
+			"id": "*:*",
+			"attribute": "minecraft:generic.armor",
+			"operation": "add_value",
+			"amount": 2
+		}
+	},
+	"legs": {
+		"type": "origins:conditioned_attribute",
+		"tick_rate": 10,
+		"condition": {
+			"type": "origins:equipped_item",
+			"equipment_slot": "legs",
+			"item_condition": {
+				"type": "origins:ingredient",
+				"ingredient": {
+					"item": "minecraft:golden_leggings"
+				}
+			}
+		},
+		"modifier": {
+			"id": "*:*",
+			"attribute": "minecraft:generic.armor",
+			"operation": "add_value",
+			"amount": 2
+		}
+	},
+	"feet": {
+		"type": "origins:conditioned_attribute",
+		"tick_rate": 10,
+		"condition": {
+			"type": "origins:equipped_item",
+			"equipment_slot": "feet",
+			"item_condition": {
+				"type": "origins:ingredient",
+				"ingredient": {
+					"item": "minecraft:golden_boots"
+				}
+			}
+		},
+		"modifier": {
+			"id": "*:*",
+			"attribute": "minecraft:generic.armor",
+			"operation": "add_value",
+			"amount": 1
+		}
+	},
+	"tool": {
+		"type": "origins:conditioned_attribute",
+		"tick_rate": 10,
+		"condition": {
+			"type": "origins:equipped_item",
+			"equipment_slot": "mainhand",
+			"item_condition": {
+				"type": "origins:any_of",
+				"conditions": [
+					{
+						"type": "origins:ingredient",
+						"ingredient": {
+							"item": "minecraft:golden_sword"
+						}
+					},
+					{
+						"type": "origins:ingredient",
+						"ingredient": {
+							"item": "minecraft:golden_pickaxe"
+						}
+					},
+					{
+						"type": "origins:ingredient",
+						"ingredient": {
+							"item": "minecraft:golden_axe"
+						}
+					},
+					{
+						"type": "origins:ingredient",
+						"ingredient": {
+							"item": "minecraft:golden_shovel"
+						}
+					},
+					{
+						"type": "origins:ingredient",
+						"ingredient": {
+							"item": "minecraft:golden_hoe"
+						}
+					}
+				]
+			}
+		},
+		"modifier": {
+			"id": "*:*",
+			"attribute": "minecraft:generic.attack_damage",
+			"operation": "add_value",
+			"amount": 2.5
+		}
+	},
+	"armor_unbreaking": {
+		"type": "origins:modify_enchantment_level",
+		"enchantment": "minecraft:unbreaking",
+		"item_condition": {
+			"type": "origins:any_of",
+			"conditions": [
+				{
+					"type": "origins:ingredient",
+					"ingredient": {
+						"item": "minecraft:golden_helmet"
+					}
+				},
+				{
+					"type": "origins:ingredient",
+					"ingredient": {
+						"item": "minecraft:golden_chestplate"
+					}
+				},
+				{
+					"type": "origins:ingredient",
+					"ingredient": {
+						"item": "minecraft:golden_leggings"
+					}
+				},
+				{
+					"type": "origins:ingredient",
+					"ingredient": {
+						"item": "minecraft:golden_boots"
+					}
+				}
+			]
+		},
+		"modifier": {
+			"operation": "add_base_early",
+			"amount": 3
+		}
+	},
+	"tool_unbreaking": {
+		"type": "origins:modify_enchantment_level",
+		"enchantment": "minecraft:unbreaking",
+		"item_condition": {
+			"type": "origins:any_of",
+			"conditions": [
+				{
+					"type": "origins:ingredient",
+					"ingredient": {
+						"item": "minecraft:golden_sword"
+					}
+				},
+				{
+					"type": "origins:ingredient",
+					"ingredient": {
+						"item": "minecraft:golden_pickaxe"
+					}
+				},
+				{
+					"type": "origins:ingredient",
+					"ingredient": {
+						"item": "minecraft:golden_axe"
+					}
+				},
+				{
+					"type": "origins:ingredient",
+					"ingredient": {
+						"item": "minecraft:golden_shovel"
+					}
+				},
+				{
+					"type": "origins:ingredient",
+					"ingredient": {
+						"item": "minecraft:golden_hoe"
+					}
+				}
+			]
+		},
+		"modifier": {
+			"operation": "add_base_early",
+			"amount": 15
+		}
+	},
+	"name": {
+		"translate": "power.poppy_smp_tweaks.piglin.golden_boost.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:gold_gradient"
+		]
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/community/silent/badge/icons/armor.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.piglin.golden_boost.armor"
+			}
+		},
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/community/silent/badge/icons/pickaxe.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.piglin.golden_boost.tools"
+			}
+		}
+	]
+}

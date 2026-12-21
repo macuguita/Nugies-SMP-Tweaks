@@ -3,7 +3,7 @@
 	"name": {
 		"translate": "origin.origins.shulk.name",
 		"assembler_core:effects": [
-			"nugies_smp_tweaks:shulk_gradient"
+			"poppy_smp_tweaks:shulk_gradient"
 		]
 	},
 	"powers": [

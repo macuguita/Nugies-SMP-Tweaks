@@ -1,9 +1,9 @@
 {
 	"schemaVersion": 1,
-	"id": "nugies_smp_tweaks",
+	"id": "poppy_smp_tweaks",
 	"version": "${version}",
-	"name": "Nugies SMP Tweaks",
-	"description": "Tweaks for Nugies SMP",
+	"name": "Poppy SMP Tweaks",
+	"description": "Tweaks for Poppy SMP",
 	"authors": [
 		"macuguita"
 	],
@@ -11,32 +11,32 @@
 		"homepage": "https://macuguita.com/"
 	},
 	"license": "EUPL-1.2",
-	"icon": "assets/nugies_smp_tweaks/icon.png",
+	"icon": "assets/poppy_smp_tweaks/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
 			{
-				"value": "com.macuguita.nugies_smp_tweaks.NugiesSMPTweaks",
+				"value": "com.macuguita.poppy_smp_tweaks.PoppySMPTweaks",
 				"adapter": "kotlin"
 			}
 		],
 		"client": [
 			{
-				"value": "com.macuguita.nugies_smp_tweaks.client.NugiesSMPTweaksClient",
+				"value": "com.macuguita.poppy_smp_tweaks.client.PoppySMPTweaksClient",
 				"adapter": "kotlin"
 			}
 		],
 		"lambdynlights:initializer": [
 			{
-				"value": "com.macuguita.nugies_smp_tweaks.client.light.PlayerDynamicLights",
+				"value": "com.macuguita.poppy_smp_tweaks.client.light.PlayerDynamicLights",
 				"adapter": "kotlin"
 			}
 		]
 	},
 	"mixins": [
-		"nugies_smp_tweaks.mixins.json",
+		"poppy_smp_tweaks.mixins.json",
 		{
-			"config": "nugies_smp_tweaks.client.mixins.json",
+			"config": "poppy_smp_tweaks.client.mixins.json",
 			"environment": "client"
 		}
 	],

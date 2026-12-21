@@ -3,7 +3,7 @@
 	"name": {
 		"translate": "origin.origins.human.name",
 		"assembler_core:effects": [
-			"nugies_smp_tweaks:wool_gradient"
+			"poppy_smp_tweaks:wool_gradient"
 		]
 	},
 	"icon": {

@@ -3,8 +3,8 @@
 	"name": {
 		"translate": "power.origins.elytra.name",
 		"assembler_core:effects": [
-			"nugies_smp_tweaks:breeze_gradient",
-			"nugies_smp_tweaks:float_gentle"
+			"poppy_smp_tweaks:breeze_gradient",
+			"poppy_smp_tweaks:float_gentle"
 		]
 	},
 	"type": "origins:elytra_flight",

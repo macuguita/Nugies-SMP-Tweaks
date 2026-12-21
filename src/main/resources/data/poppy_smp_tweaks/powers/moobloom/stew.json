@@ -1,0 +1,30 @@
+{
+	"type": "origins:modify_food",
+	"item_condition": {
+		"type": "origins:ingredient",
+		"ingredient": {
+			"item": "minecraft:mushroom_stew"
+		}
+	},
+	"food_modifier": {
+		"operation": "add_base_early",
+		"amount": 3
+	},
+	"saturation_modifier": {
+		"operation": "add_base_early",
+		"amount": 1
+	},
+	"entity_action": {
+		"type": "origins:heal",
+		"amount": 2
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/regeneration.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.moobloom.stew.details"
+			}
+		}
+	]
+}

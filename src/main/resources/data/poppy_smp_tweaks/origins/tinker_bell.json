@@ -1,0 +1,24 @@
+{
+	"name": {
+		"translate": "origin.poppy_smp_tweaks.tinker_bell.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:gold_gradient",
+			"poppy_smp_tweaks:float_gentle"
+		]
+	},
+	"powers": [
+		"poppy_smp_tweaks:general/quarter_size",
+		"poppy_smp_tweaks:tinker_bell/pixie_light",
+		"poppy_smp_tweaks:tinker_bell/fairy_dust",
+		"poppy_smp_tweaks:general/levitate",
+		"poppy_smp_tweaks:general/featherweight",
+		"poppy_smp_tweaks:tinker_bell/big_appetite",
+		"poppy_smp_tweaks:general/six_hearts"
+	],
+	"icon": {
+		"id": "minecraft:glowstone_dust"
+	},
+	"order": 25,
+	"impact": 3,
+	"unchoosable": true
+}

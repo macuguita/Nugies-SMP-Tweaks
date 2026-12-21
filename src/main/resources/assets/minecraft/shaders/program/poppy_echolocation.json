@@ -1,0 +1,321 @@
+{
+	"blend": {
+		"func": "add",
+		"srcrgb": "one",
+		"dstrgb": "zero"
+	},
+	"vertex": "blit",
+	"fragment": "poppy_echolocation",
+	"attributes": [
+		"Position"
+	],
+	"samplers": [
+		{
+			"name": "DiffuseSampler"
+		},
+		{
+			"name": "DepthSampler"
+		},
+		{
+			"name": "EntitySampler"
+		}
+	],
+	"uniforms": [
+		{
+			"name": "ProjMat",
+			"type": "matrix4x4",
+			"count": 16,
+			"values": [
+				1.0,
+				0,
+				0,
+				0,
+				0,
+				1.0,
+				0,
+				0,
+				0,
+				0,
+				1.0,
+				0,
+				0,
+				0,
+				0,
+				1.0
+			]
+		},
+		{
+			"name": "InSize",
+			"type": "float",
+			"count": 2,
+			"values": [
+				1.0,
+				1.0
+			]
+		},
+		{
+			"name": "OutSize",
+			"type": "float",
+			"count": 2,
+			"values": [
+				1.0,
+				1.0
+			]
+		},
+		{
+			"name": "InvProjMat",
+			"type": "matrix4x4",
+			"count": 16,
+			"values": [
+				1.0,
+				0,
+				0,
+				0,
+				0,
+				1.0,
+				0,
+				0,
+				0,
+				0,
+				1.0,
+				0,
+				0,
+				0,
+				0,
+				1.0
+			]
+		},
+		{
+			"name": "InvViewMat",
+			"type": "matrix4x4",
+			"count": 16,
+			"values": [
+				1.0,
+				0,
+				0,
+				0,
+				0,
+				1.0,
+				0,
+				0,
+				0,
+				0,
+				1.0,
+				0,
+				0,
+				0,
+				0,
+				1.0
+			]
+		},
+		{
+			"name": "Params",
+			"type": "float",
+			"count": 4,
+			"values": [
+				3.0,
+				6.0,
+				0.02,
+				0.6
+			]
+		},
+		{
+			"name": "Params2",
+			"type": "float",
+			"count": 4,
+			"values": [
+				18.0,
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "Ring0",
+			"type": "float",
+			"count": 4,
+			"values": [
+				0.0,
+				0.0,
+				0.0,
+				2.0
+			]
+		},
+		{
+			"name": "RingInfo0",
+			"type": "float",
+			"count": 4,
+			"values": [
+				0.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "Ring1",
+			"type": "float",
+			"count": 4,
+			"values": [
+				0.0,
+				0.0,
+				0.0,
+				2.0
+			]
+		},
+		{
+			"name": "RingInfo1",
+			"type": "float",
+			"count": 4,
+			"values": [
+				0.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "Ring2",
+			"type": "float",
+			"count": 4,
+			"values": [
+				0.0,
+				0.0,
+				0.0,
+				2.0
+			]
+		},
+		{
+			"name": "RingInfo2",
+			"type": "float",
+			"count": 4,
+			"values": [
+				0.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "Ring3",
+			"type": "float",
+			"count": 4,
+			"values": [
+				0.0,
+				0.0,
+				0.0,
+				2.0
+			]
+		},
+		{
+			"name": "RingInfo3",
+			"type": "float",
+			"count": 4,
+			"values": [
+				0.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "Ring4",
+			"type": "float",
+			"count": 4,
+			"values": [
+				0.0,
+				0.0,
+				0.0,
+				2.0
+			]
+		},
+		{
+			"name": "RingInfo4",
+			"type": "float",
+			"count": 4,
+			"values": [
+				0.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "Ring5",
+			"type": "float",
+			"count": 4,
+			"values": [
+				0.0,
+				0.0,
+				0.0,
+				2.0
+			]
+		},
+		{
+			"name": "RingInfo5",
+			"type": "float",
+			"count": 4,
+			"values": [
+				0.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "Ring6",
+			"type": "float",
+			"count": 4,
+			"values": [
+				0.0,
+				0.0,
+				0.0,
+				2.0
+			]
+		},
+		{
+			"name": "RingInfo6",
+			"type": "float",
+			"count": 4,
+			"values": [
+				0.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "Ring7",
+			"type": "float",
+			"count": 4,
+			"values": [
+				0.0,
+				0.0,
+				0.0,
+				2.0
+			]
+		},
+		{
+			"name": "RingInfo7",
+			"type": "float",
+			"count": 4,
+			"values": [
+				0.0,
+				1.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "Params3",
+			"type": "float",
+			"count": 4,
+			"values": [
+				3.0,
+				6.0,
+				1.0,
+				0.0
+			]
+		}
+	]
+}

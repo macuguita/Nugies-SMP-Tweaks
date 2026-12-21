@@ -1,0 +1,44 @@
+{
+	"type": "origins:active_self",
+	"key": {
+		"key": "key.origins.primary_active",
+		"continuous": false
+	},
+	"cooldown": 100,
+	"hud_render": {
+		"should_render": true,
+		"sprite_location": "origins:textures/gui/community/spiderkolo/resource_bar_03.png",
+		"bar_index": 23
+	},
+	"entity_action": {
+		"type": "poppy_smp_tweaks:fairy_dust"
+	},
+	"name": {
+		"translate": "power.poppy_smp_tweaks.tinker_bell.fairy_dust.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:gold_gradient"
+		]
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/badge/active.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.tinker_bell.fairy_dust.keybind",
+				"with": [
+					{
+						"keybind": "key.origins.secondary_active",
+						"color": "aqua"
+					}
+				]
+			}
+		},
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/badge/star.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.tinker_bell.fairy_dust.details"
+			}
+		}
+	]
+}

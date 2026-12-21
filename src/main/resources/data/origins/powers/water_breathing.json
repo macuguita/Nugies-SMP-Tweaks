@@ -3,7 +3,7 @@
 	"name": {
 		"translate": "power.origins.water_breathing.name",
 		"assembler_core:effects": [
-			"nugies_smp_tweaks:ocean_gradient"
+			"poppy_smp_tweaks:ocean_gradient"
 		]
 	},
 	"type": "origins:water_breathing"

@@ -1,0 +1,112 @@
+{
+	"type": "origins:multiple",
+	"seafood_only": {
+		"type": "origins:prevent_item_use",
+		"item_condition": {
+			"type": "origins:all_of",
+			"conditions": [
+				{
+					"type": "origins:food"
+				},
+				{
+					"type": "origins:any_of",
+					"conditions": [
+						{
+							"type": "origins:ingredient",
+							"ingredient": {
+								"tag": "minecraft:fishes"
+							}
+						},
+						{
+							"type": "origins:ingredient",
+							"ingredient": {
+								"item": "minecraft:dried_kelp"
+							}
+						}
+					],
+					"inverted": true
+				},
+				{
+					"type": "origins:ingredient",
+					"ingredient": {
+						"tag": "origins:ignore_diet"
+					},
+					"inverted": true
+				}
+			]
+		}
+	},
+	"fresh_catch": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:any_of",
+			"conditions": [
+				{
+					"type": "origins:ingredient",
+					"ingredient": {
+						"item": "minecraft:cod"
+					}
+				},
+				{
+					"type": "origins:ingredient",
+					"ingredient": {
+						"item": "minecraft:salmon"
+					}
+				},
+				{
+					"type": "origins:ingredient",
+					"ingredient": {
+						"item": "minecraft:tropical_fish"
+					}
+				}
+			]
+		},
+		"food_modifier": {
+			"operation": "add_base_early",
+			"amount": 2
+		},
+		"saturation_modifier": {
+			"operation": "add_base_early",
+			"amount": 1.5
+		}
+	},
+	"foragers_luck": {
+		"type": "origins:attribute",
+		"modifier": {
+			"id": "*:*",
+			"attribute": "minecraft:generic.luck",
+			"operation": "add_value",
+			"amount": 2.0
+		}
+	},
+	"metabolism": {
+		"type": "origins:modify_exhaustion",
+		"modifier": {
+			"operation": "multiply_base_multiplicative",
+			"amount": 0.3
+		}
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "origins:textures/gui/badge/info.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.otter.river_forager.diet"
+			}
+		},
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/luck.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.otter.river_forager.luck"
+			}
+		},
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/hunger.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.otter.river_forager.metabolism"
+			}
+		}
+	]
+}

@@ -1,0 +1,20 @@
+{
+	"type": "origins:modify_damage_taken",
+	"damage_condition": {
+		"type": "origins:in_tag",
+		"tag": "minecraft:is_fire"
+	},
+	"modifier": {
+		"operation": "add_base_early",
+		"amount": 4
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/wither.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.animal.stronger_burn.details"
+			}
+		}
+	]
+}

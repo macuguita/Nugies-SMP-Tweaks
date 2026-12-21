@@ -3,7 +3,7 @@
 	"name": {
 		"translate": "origin.origins.enderian.name",
 		"assembler_core:effects": [
-			"nugies_smp_tweaks:ender_gradient"
+			"poppy_smp_tweaks:ender_gradient"
 		]
 	},
 	"powers": [

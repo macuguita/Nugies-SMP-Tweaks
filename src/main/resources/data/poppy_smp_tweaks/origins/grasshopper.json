@@ -1,0 +1,23 @@
+{
+	"name": {
+		"translate": "origin.poppy_smp_tweaks.grasshopper.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:meadow_gradient",
+			"poppy_smp_tweaks:float_gentle"
+		]
+	},
+	"powers": [
+		"poppy_smp_tweaks:general/quarter_size",
+		"poppy_smp_tweaks:animal/higher_motion",
+		"origins:vegetarian",
+		"poppy_smp_tweaks:general/five_hearts"
+	],
+	"icon": {
+		"id": "minecraft:magenta_dye",
+		"components": {
+			"minecraft:custom_model_data": 1317
+		}
+	},
+	"order": 19,
+	"impact": 3
+}

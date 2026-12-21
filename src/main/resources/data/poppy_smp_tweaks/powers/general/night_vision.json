@@ -1,0 +1,12 @@
+{
+	"type": "origins:night_vision",
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/night_vision.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.general.night_vision.details"
+			}
+		}
+	]
+}

@@ -3,7 +3,7 @@
 	"name": {
 		"translate": "power.origins.burning_wrath.name",
 		"assembler_core:effects": [
-			"nugies_smp_tweaks:flame_gradient"
+			"poppy_smp_tweaks:flame_gradient"
 		]
 	},
 	"type": "origins:modify_damage_dealt",

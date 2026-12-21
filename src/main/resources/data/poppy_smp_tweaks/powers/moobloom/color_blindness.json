@@ -1,0 +1,5 @@
+{
+	"type": "origins:shader",
+	"shader": "poppy_smp_tweaks:shaders/post/red_green.json",
+	"toggleable": false
+}

@@ -1,9 +1,0 @@
-{
-	"type": "origins:multiple",
-	"wings": {
-		"type": "origins:prevent_elytra_flight"
-	},
-	"vehicles": {
-		"type": "nugies_smp_tweaks:prevent_riding"
-	}
-}

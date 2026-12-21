@@ -1,0 +1,32 @@
+{
+	"name": {
+		"translate": "origin.poppy_smp_tweaks.warden.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:sculk_gradient"
+		]
+	},
+	"powers": [
+		"poppy_smp_tweaks:general/giant",
+		"poppy_smp_tweaks:warden/neutral_hostiles",
+		"poppy_smp_tweaks:general/twenty_hearts",
+		"poppy_smp_tweaks:warden/double_damage",
+		"poppy_smp_tweaks:warden/hungry",
+		"poppy_smp_tweaks:general/no_elytra",
+		"poppy_smp_tweaks:warden/echolocation",
+		"poppy_smp_tweaks:warden/sniff_out",
+		"poppy_smp_tweaks:warden/sculk_dive",
+		"poppy_smp_tweaks:warden/immovable",
+		"poppy_smp_tweaks:warden/heavy_hands",
+		"origins:fire_immunity",
+		"poppy_smp_tweaks:warden/darkness_immunity",
+		"poppy_smp_tweaks:warden/silent_steps"
+	],
+	"icon": {
+		"id": "minecraft:magenta_dye",
+		"components": {
+			"minecraft:custom_model_data": 1312
+		}
+	},
+	"order": 3,
+	"impact": 3
+}

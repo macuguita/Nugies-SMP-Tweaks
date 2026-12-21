@@ -3,7 +3,7 @@
 	"name": {
 		"translate": "power.origins.throw_ender_pearl.name",
 		"assembler_core:effects": [
-			"nugies_smp_tweaks:ender_gradient"
+			"poppy_smp_tweaks:ender_gradient"
 		]
 	},
 	"type": "origins:fire_projectile",
@@ -25,7 +25,7 @@
 			"type": "origins:tooltip",
 			"sprite": "origins:textures/gui/badge/active.png",
 			"text": {
-				"translate": "badge.nugies_smp_tweaks.origins.throw_ender_pearl.keybind",
+				"translate": "badge.poppy_smp_tweaks.origins.throw_ender_pearl.keybind",
 				"with": [
 					{
 						"keybind": "key.origins.primary_active",

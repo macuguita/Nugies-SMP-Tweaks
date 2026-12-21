@@ -3,7 +3,7 @@
 	"name": {
 		"translate": "power.origins.cat_vision.name",
 		"assembler_core:effects": [
-			"nugies_smp_tweaks:tabby_gradient"
+			"poppy_smp_tweaks:tabby_gradient"
 		]
 	},
 	"type": "origins:night_vision",
