@@ -4,6 +4,7 @@ import com.macuguita.poppy_smp_tweaks.PoppySMPTweaks
 import com.macuguita.poppy_smp_tweaks.power.type.BurrowPowerType
 import com.macuguita.poppy_smp_tweaks.power.type.DynamicLightPowerType
 import com.macuguita.poppy_smp_tweaks.power.type.EcholocationPowerType
+import com.macuguita.poppy_smp_tweaks.power.type.HitboxWidthPowerType
 import com.macuguita.poppy_smp_tweaks.power.type.HoverPowerType
 import com.macuguita.poppy_smp_tweaks.power.type.KeyHeldPowerType
 import com.macuguita.poppy_smp_tweaks.power.type.PreventMobTargetPowerType
@@ -22,6 +23,9 @@ object ModPowerTypes {
 
 	val ECHOLOCATION: PowerConfiguration<EcholocationPowerType> =
 		register(PowerConfiguration.of(PoppySMPTweaks.id("echolocation"), EcholocationPowerType.DATA_FACTORY))
+
+	val HITBOX_WIDTH: PowerConfiguration<HitboxWidthPowerType> =
+		register(PowerConfiguration.of(PoppySMPTweaks.id("hitbox_width"), HitboxWidthPowerType.DATA_FACTORY))
 
 	val HOVER: PowerConfiguration<HoverPowerType> =
 		register(PowerConfiguration.of(PoppySMPTweaks.id("hover"), HoverPowerType.DATA_FACTORY))

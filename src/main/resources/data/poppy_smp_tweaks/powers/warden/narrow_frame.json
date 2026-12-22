@@ -1,0 +1,5 @@
+{
+	"type": "poppy_smp_tweaks:hitbox_width",
+	"multiplier": 0.75,
+	"hidden": true
+}
