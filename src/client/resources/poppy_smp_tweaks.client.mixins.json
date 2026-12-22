@@ -8,6 +8,7 @@
 		"LevelRendererAccessor",
 		"LevelRendererMixin",
 		"LivingEntityRendererMixin",
+    "OwnRiderPickMixin",
 		"MinecraftMixin",
 		"PostChainAccessor"
 	],

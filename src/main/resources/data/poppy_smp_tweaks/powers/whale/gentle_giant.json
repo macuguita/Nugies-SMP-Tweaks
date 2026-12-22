@@ -34,10 +34,20 @@
 					}
 				},
 				{
+					"type": "origins:actor_condition",
+					"condition": {
+						"type": "origins:attribute",
+						"attribute": "minecraft:generic.scale",
+						"comparison": "<=",
+						"compare_to": 1.944
+					}
+				},
+				{
 					"type": "origins:target_condition",
 					"condition": {
 						"type": "origins:passenger",
-						"inverted": true
+						"comparison": "<",
+						"compare_to": 2
 					}
 				}
 			]
