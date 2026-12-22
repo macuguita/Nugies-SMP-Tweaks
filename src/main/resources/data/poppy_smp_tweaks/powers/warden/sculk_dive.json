@@ -5,7 +5,6 @@
 		"key": {
 			"key": "key.origins.secondary_active"
 		},
-		"burrowable_blocks": "poppy_smp_tweaks:burrowable",
 		"sculk_blocks": "poppy_smp_tweaks:sculk_burrowable",
 		"hud_render": {
 			"should_render": true,
@@ -45,7 +44,8 @@
 			"type": "origins:all_of",
 			"conditions": [
 				{
-					"type": "poppy_smp_tweaks:burrow_on_sculk"
+					"type": "origins:power_active",
+					"power": "*:*_burrow"
 				},
 				{
 					"type": "origins:any_of",

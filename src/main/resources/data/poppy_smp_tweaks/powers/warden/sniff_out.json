@@ -29,7 +29,12 @@
 			}
 		]
 	},
-	"cooldown": 1200,
+	"cooldown": 800,
+	"hud_render": {
+		"should_render": true,
+		"sprite_location": "origins:textures/gui/resource_bar.png",
+		"bar_index": 2
+	},
 	"name": {
 		"translate": "power.poppy_smp_tweaks.warden.sniff_out.name",
 		"assembler_core:effects": [

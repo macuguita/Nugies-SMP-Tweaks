@@ -17,7 +17,9 @@ import net.minecraft.world.entity.Entity
 import net.minecraft.world.entity.LivingEntity
 import net.minecraft.world.entity.Mob
 import net.minecraft.world.entity.MobCategory
+import net.minecraft.world.entity.OwnableEntity
 import net.minecraft.world.entity.animal.AbstractFish
+import net.minecraft.world.entity.animal.Bucketable
 import net.minecraft.world.entity.item.ItemEntity
 import net.minecraft.world.entity.monster.ElderGuardian
 import net.minecraft.world.phys.Vec3
@@ -72,11 +74,18 @@ object GulpTracker {
 		player.serverLevel().sendParticles(ParticleTypes.BUBBLE_POP, mouth.x, mouth.y, mouth.z, 60, 2.0, 1.0, 2.0, 0.05)
 	}
 
-	/** Anything Impaling hurts, or that counts towards a water mob cap. Name-tagged creatures are safe. */
+	/** Anything Impaling hurts, or that counts towards a water mob cap. Pets are safe: see [isPet]. */
 	private fun isPrey(entity: Entity): Boolean {
-		if (entity !is Mob || !entity.isAlive || entity.hasCustomName() || entity is ElderGuardian) return false
+		if (entity !is Mob || !entity.isAlive || isPet(entity) || entity is ElderGuardian) return false
 		return entity.type.`is`(EntityTypeTags.SENSITIVE_TO_IMPALING) || entity.type.category in WATER_CATEGORIES
 	}
+
+	/** Tamed, name-tagged, leashed, or released from a bucket. */
+	private fun isPet(mob: Mob): Boolean =
+		mob.hasCustomName() ||
+			mob.isLeashed ||
+			(mob is OwnableEntity && mob.ownerUUID != null) ||
+			(mob is Bucketable && mob.fromBucket())
 
 	private fun pull(target: Entity, mouth: Vec3, speed: Double) {
 		val offset = mouth.subtract(target.position())

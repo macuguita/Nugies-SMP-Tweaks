@@ -58,6 +58,18 @@
 					"ingredient": {
 						"item": "minecraft:tropical_fish"
 					}
+				},
+				{
+					"type": "origins:ingredient",
+					"ingredient": {
+						"item": "minecraft:cooked_cod"
+					}
+				},
+				{
+					"type": "origins:ingredient",
+					"ingredient": {
+						"item": "minecraft:cooked_salmon"
+					}
 				}
 			]
 		},

@@ -23,6 +23,14 @@ public class LivingEntityMixin {
 		BurrowPowerType.onJump((LivingEntity) (Object) this);
 	}
 
+	// Diving lands without fall damage, as in Splatoon
+	@Inject(method = "causeFallDamage", at = @At("HEAD"), cancellable = true)
+	private void poppy$burrowNoFallDamage(float fallDistance, float multiplier, DamageSource source, CallbackInfoReturnable<Boolean> cir) {
+		if (BurrowPowerType.isBurrowed((LivingEntity) (Object) this)) {
+			cir.setReturnValue(false);
+		}
+	}
+
 	@Inject(method = "hurt", at = @At("RETURN"))
 	private void poppy$burrowDamageInterrupt(DamageSource source, float amount, CallbackInfoReturnable<Boolean> cir) {
 		if (cir.getReturnValue()) {

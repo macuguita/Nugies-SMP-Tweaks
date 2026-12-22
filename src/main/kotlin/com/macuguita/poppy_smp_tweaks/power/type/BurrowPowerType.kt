@@ -30,24 +30,21 @@ import net.minecraft.world.entity.ai.attributes.Attribute
 import net.minecraft.world.entity.ai.attributes.AttributeModifier
 import net.minecraft.world.entity.ai.attributes.Attributes
 import net.minecraft.world.entity.player.Player
-import net.minecraft.world.level.BlockCollisions
 import net.minecraft.world.level.block.Block
 import net.minecraft.world.phys.Vec3
 
 /**
  * Splatoon-inspired ground dive/swim power.
- * Tracks hold state, surface detection, an airborne ledge grace window, stamina, emerge lockout,
+ * Tracks hold state, surface detection, stamina, emerge lockout,
  * damage interrupt cooldown, emerge hops, and transient attribute modifiers in one place.
  */
 class BurrowPowerType(
 	override val key: KeyBindingReference,
-	private val burrowableBlocks: TagKey<Block>,
 	private val sculkBlocks: TagKey<Block>,
 	private val maxStamina: Int,
 	private val damageCooldown: Int,
 	private val exhaustCooldown: Int,
 	private val emergeLockoutDuration: Int,
-	private val airGraceTicksMax: Int,
 	private val scaleMultiplier: Double,
 	private val groundSpeedBonus: Double,
 	private val sculkSpeedBonus: Double,
@@ -65,7 +62,6 @@ class BurrowPowerType(
 	var onSculk: Boolean = false
 		private set
 
-	private var airGraceTicks: Int = 0
 	private var jumpedOut: Boolean = false
 	private var reenterDelay: Int = 0
 	private var diveCooldown: Int = 0
@@ -95,7 +91,8 @@ class BurrowPowerType(
 		if (emergeLockout > 0) emergeLockout--
 
 		val nearSculk = isTouchingSculk(entity)
-		val onBurrowable = isOnBurrowableGround(entity)
+		// Any ground or wall will do; sculk only adds its bonuses.
+		val onSurface = entity.onGround() || isTouchingWall(entity)
 
 		if (jumpedOut && reenterDelay == 0 && (entity.onGround() || nearSculk)) {
 			jumpedOut = false
@@ -109,25 +106,13 @@ class BurrowPowerType(
 			value <= 0
 
 		if (burrowed) {
-			when {
-				!held || blocked -> exitBurrow(entity, playEffects = true)
-				onBurrowable || nearSculk -> {
-					airGraceTicks = 0
-					onSculk = nearSculk
-				}
-				entity.onGround() -> {
-					// Stepped onto a non-burrowable surface (e.g. wood planks or stone bricks).
-					exitBurrow(entity, playEffects = true)
-				}
-				else -> {
-					// Airborne after walking off a ledge without jumping: keep submerged briefly for 1-2 block drops.
-					airGraceTicks++
-					if (airGraceTicks > airGraceTicksMax) {
-						exitBurrow(entity, playEffects = false)
-					}
-				}
+			// Like in Splatoon, falling keeps you submerged; only letting go, jumping or being blocked surfaces you.
+			if (!held || blocked) {
+				exitBurrow(entity, playEffects = true)
+			} else {
+				onSculk = nearSculk
 			}
-		} else if (held && !blocked && !jumpedOut && reenterDelay == 0 && (onBurrowable || nearSculk)) {
+		} else if (held && !blocked && !jumpedOut && reenterDelay == 0 && (onSurface || nearSculk)) {
 			enterBurrow(entity, nearSculk)
 		}
 
@@ -207,7 +192,6 @@ class BurrowPowerType(
 		held = false
 		burrowed = false
 		onSculk = false
-		airGraceTicks = 0
 		jumpedOut = false
 		reenterDelay = 0
 		diveCooldown = 0
@@ -221,7 +205,6 @@ class BurrowPowerType(
 	private fun enterBurrow(entity: LivingEntity, sculk: Boolean) {
 		burrowed = true
 		onSculk = sculk
-		airGraceTicks = 0
 		playSound(entity, SoundEvents.WARDEN_DIG, 0.6f, 1.6f)
 		spawnPopParticles(entity, 12, 0.2)
 	}
@@ -229,7 +212,6 @@ class BurrowPowerType(
 	private fun exitBurrow(entity: LivingEntity, playEffects: Boolean, pitch: Float = 1.3f) {
 		burrowed = false
 		onSculk = false
-		airGraceTicks = 0
 		emergeLockout = maxOf(emergeLockout, emergeLockoutDuration)
 		if (playEffects) {
 			playSound(entity, SoundEvents.WARDEN_EMERGE, 0.55f, pitch)
@@ -249,16 +231,10 @@ class BurrowPowerType(
 		return false
 	}
 
-	private fun isOnBurrowableGround(entity: Entity): Boolean {
-		if (!entity.onGround()) return false
-		val level = entity.level()
-		if (level.getBlockState(entity.onPos).`is`(burrowableBlocks)) return true
-		val checkBox = entity.boundingBox.move(0.0, -0.15, 0.0)
-		val collisions = BlockCollisions(level, entity, checkBox, false) { pos, _ -> pos }
-		while (collisions.hasNext()) {
-			if (level.getBlockState(collisions.next()).`is`(burrowableBlocks)) return true
-		}
-		return false
+	private fun isTouchingWall(entity: Entity): Boolean {
+		// Widened sideways only, and lifted off the floor so that the ground doesn't count.
+		val box = entity.boundingBox.inflate(0.1, 0.0, 0.1).contract(0.0, -0.05, 0.0)
+		return entity.level().getBlockCollisions(entity, box).any { !it.isEmpty }
 	}
 
 	private fun syncAttributes(entity: LivingEntity) {
@@ -312,7 +288,6 @@ class BurrowPowerType(
 		private const val DEFAULT_DAMAGE_COOLDOWN = 100
 		private const val DEFAULT_EXHAUST_COOLDOWN = 40
 		private const val DEFAULT_EMERGE_LOCKOUT = 10
-		private const val DEFAULT_AIR_GRACE_TICKS = 8
 		private const val DEFAULT_SCALE_MULTIPLIER = -0.72
 		private const val DEFAULT_GROUND_SPEED_BONUS = 0.45
 		private const val DEFAULT_SCULK_SPEED_BONUS = 0.35
@@ -331,13 +306,11 @@ class BurrowPowerType(
 		val DATA_FACTORY: TypedDataObjectFactory<BurrowPowerType> = TypedDataObjectFactory.simple(
 			SerializableData()
 				.add("key", ApoliDataTypes.BACKWARDS_COMPATIBLE_KEY, KeyBindingReference.NONE)
-				.add("burrowable_blocks", SerializableDataTypes.BLOCK_TAG)
 				.add("sculk_blocks", SerializableDataTypes.BLOCK_TAG)
 				.add("max_stamina", SerializableDataTypes.POSITIVE_INT, DEFAULT_MAX_STAMINA)
 				.add("damage_cooldown", SerializableDataTypes.NON_NEGATIVE_INT, DEFAULT_DAMAGE_COOLDOWN)
 				.add("exhaust_cooldown", SerializableDataTypes.NON_NEGATIVE_INT, DEFAULT_EXHAUST_COOLDOWN)
 				.add("emerge_lockout", SerializableDataTypes.NON_NEGATIVE_INT, DEFAULT_EMERGE_LOCKOUT)
-				.add("air_grace_ticks", SerializableDataTypes.NON_NEGATIVE_INT, DEFAULT_AIR_GRACE_TICKS)
 				.add("scale_multiplier", SerializableDataTypes.DOUBLE, DEFAULT_SCALE_MULTIPLIER)
 				.add("ground_speed_bonus", SerializableDataTypes.DOUBLE, DEFAULT_GROUND_SPEED_BONUS)
 				.add("sculk_speed_bonus", SerializableDataTypes.DOUBLE, DEFAULT_SCULK_SPEED_BONUS)
@@ -348,13 +321,11 @@ class BurrowPowerType(
 			{ data ->
 				BurrowPowerType(
 					key = data.get("key"),
-					burrowableBlocks = data.get("burrowable_blocks"),
 					sculkBlocks = data.get("sculk_blocks"),
 					maxStamina = data.get("max_stamina"),
 					damageCooldown = data.get("damage_cooldown"),
 					exhaustCooldown = data.get("exhaust_cooldown"),
 					emergeLockoutDuration = data.get("emerge_lockout"),
-					airGraceTicksMax = data.get("air_grace_ticks"),
 					scaleMultiplier = data.get("scale_multiplier"),
 					groundSpeedBonus = data.get("ground_speed_bonus"),
 					sculkSpeedBonus = data.get("sculk_speed_bonus"),
@@ -367,13 +338,11 @@ class BurrowPowerType(
 			{ powerType, serializableData ->
 				serializableData.instance()
 					.set("key", powerType.key)
-					.set("burrowable_blocks", powerType.burrowableBlocks)
 					.set("sculk_blocks", powerType.sculkBlocks)
 					.set("max_stamina", powerType.maxStamina)
 					.set("damage_cooldown", powerType.damageCooldown)
 					.set("exhaust_cooldown", powerType.exhaustCooldown)
 					.set("emerge_lockout", powerType.emergeLockoutDuration)
-					.set("air_grace_ticks", powerType.airGraceTicksMax)
 					.set("scale_multiplier", powerType.scaleMultiplier)
 					.set("ground_speed_bonus", powerType.groundSpeedBonus)
 					.set("sculk_speed_bonus", powerType.sculkSpeedBonus)
@@ -393,7 +362,6 @@ class BurrowPowerType(
 			entity.deltaMovement = Vec3(velocity.x, velocity.y * (1.0 + power.emergeHopMultiplier), velocity.z)
 			power.burrowed = false
 			power.onSculk = false
-			power.airGraceTicks = 0
 			power.jumpedOut = true
 			power.reenterDelay = REENTER_DELAY_AFTER_JUMP
 			PoppySMPTweaks.onClientBurrowJump(power.power.id)
@@ -414,6 +382,10 @@ class BurrowPowerType(
 		@JvmStatic
 		fun isBurrowedOnSculk(entity: Entity): Boolean =
 			PowerHolderComponent.hasPowerType(entity, BurrowPowerType::class.java) { it.burrowed && it.onSculk }
+
+		@JvmStatic
+		fun isBurrowed(entity: Entity): Boolean =
+			PowerHolderComponent.hasPowerType(entity, BurrowPowerType::class.java) { it.burrowed }
 
 		@JvmStatic
 		fun isCombatLocked(entity: Entity): Boolean =
