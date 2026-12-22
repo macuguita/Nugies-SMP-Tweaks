@@ -6,6 +6,7 @@
     "ChatTypeMixin",
     "EndPortalBlockMixin",
     "EntityMixin",
+    "PlayerListMixin",
     "PortalShapeMixin",
     "ServerPlayerMixin",
     "GameEventDispatcherMixin",
