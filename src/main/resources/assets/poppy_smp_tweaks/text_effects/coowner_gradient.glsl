@@ -1,10 +1,12 @@
-// Vertical blue gradient for the Co-Owner role tag
-#define TOP rgbColor(163, 185, 247)
-#define BOTTOM rgbColor(89, 120, 207)
+// Metallic gradient for the Co-Owner role tag
+#define TOP rgbColor(167, 184, 220)
+#define BASE rgbColor(108, 136, 196)
+#define BOTTOM rgbColor(89, 112, 161)
 
 void colorGlyph(inout Glyph glyph, inout vec4 color) {
+    if (color.a <= 0.1) return;
+
     float v = clamp(glyph.at.y / max(glyph.size.y, 1.0), 0.0, 1.0);
-    vec3 gradient = mix(TOP, BOTTOM, v);
-    vec3 texel = glyphTexel(glyph, glyph.at).rgb;
-    color.rgb = texel * (glyph.shadow ? gradient * 0.25 : gradient);
+    vec3 gradient = v < 0.5 ? mix(TOP, BASE, v * 2.0) : mix(BASE, BOTTOM, v * 2.0 - 1.0);
+    paint(glyph, color, glyphTexel(glyph, glyph.at).rgb * gradient);
 }

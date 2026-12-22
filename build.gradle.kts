@@ -24,12 +24,14 @@ repositories {
 		}
 	}
 	exclusiveContent {
-		forRepository {
-			maven("https://maven.macuguita.com/releases/")
-			maven("https://maven.macuguita.com/snapshots/")
-		}
+		forRepositories (
+			maven("https://maven.macuguita.com/releases/"),
+			maven("https://maven.macuguita.com/snapshots/"),
+		)
 		filter {
 			includeGroup("com.macuguita")
+			includeGroup("folk.sisby")
+			includeGroupAndSubgroups("org.quiltmc")
 		}
 	}
 	exclusiveContent {
@@ -98,6 +100,7 @@ dependencies {
 		exclude(group = "carpet")
 		exclude(group = "net.fabricmc")
 	}
+	include(modApi("folk.sisby:kaleido-config:0.3.3+1.3.2")!!)
 }
 
 tasks.processResources {
