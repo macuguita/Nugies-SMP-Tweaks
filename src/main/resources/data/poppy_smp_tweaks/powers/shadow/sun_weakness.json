@@ -1,0 +1,49 @@
+{
+	"type": "origins:action_over_time",
+	"interval": 10,
+	"condition": {
+		"type": "origins:exposed_to_sun"
+	},
+	"entity_action": {
+		"type": "origins:and",
+		"actions": [
+			{
+				"type": "origins:apply_effect",
+				"effect": {
+					"id": "minecraft:strength",
+					"duration": 30,
+					"amplifier": 0,
+					"ambient": true,
+					"show_particles": false,
+					"show_icon": true
+				}
+			},
+			{
+				"type": "origins:apply_effect",
+				"effect": {
+					"id": "minecraft:speed",
+					"duration": 30,
+					"amplifier": 0,
+					"ambient": true,
+					"show_particles": false,
+					"show_icon": true
+				}
+			}
+		]
+	},
+	"name": {
+		"translate": "power.poppy_smp_tweaks.shadow.sun_weakness.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:phantom_gradient"
+		]
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/strength.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.shadow.sun_weakness.details"
+			}
+		}
+	]
+}

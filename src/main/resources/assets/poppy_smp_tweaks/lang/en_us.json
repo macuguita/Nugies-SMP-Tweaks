@@ -369,5 +369,20 @@
 	"badge.poppy_smp_tweaks.caffeine_addict.jittery.details": "+10% movement speed.",
 	"badge.poppy_smp_tweaks.caffeine_addict.wired.details": "Mild night vision and immunity to Mining Fatigue.",
 	"badge.poppy_smp_tweaks.caffeine_addict.caffeine_rush.keybind": "Press [%s] to gain Speed II and Haste II for 15s (60s cooldown).",
-	"badge.poppy_smp_tweaks.caffeine_addict.caffeine_rush.details": "Speed II and Haste II for 15 seconds."
+	"badge.poppy_smp_tweaks.caffeine_addict.caffeine_rush.details": "Speed II and Haste II for 15 seconds.",
+	"origin.poppy_smp_tweaks.shadow.name": "Shadow",
+	"origin.poppy_smp_tweaks.shadow.description": "You are one with the shadows.",
+	"power.poppy_smp_tweaks.shadow.invisibility.name": "Shadow",
+	"power.poppy_smp_tweaks.shadow.invisibility.description": "You are invisible almost everywhere. Only full daylight or standing right by a bright light exposes you.",
+	"power.poppy_smp_tweaks.shadow.shadow_form.name": "Shadow Form",
+	"power.poppy_smp_tweaks.shadow.shadow_form.description": "Turn into dark energy and pass through blocks.",
+	"power.poppy_smp_tweaks.shadow.storage.name": "Shadow Storage",
+	"power.poppy_smp_tweaks.shadow.storage.description": "Warp the shadows into a storage space only you can reach, kept on death.",
+	"power.poppy_smp_tweaks.shadow.sun_weakness.name": "Sunlit Shadow",
+	"power.poppy_smp_tweaks.shadow.sun_weakness.description": "The sun's harsh rays make you stronger and faster.",
+	"badge.poppy_smp_tweaks.shadow.invisibility.details": "Invisible (armor included) at light level 14 or lower.",
+	"badge.poppy_smp_tweaks.shadow.shadow_form.keybind": "Press [%s] to enter or leave Shadow Form.",
+	"badge.poppy_smp_tweaks.shadow.shadow_form.details": "Flight, phasing, invisibility, invulnerability and night vision. Energy drains over 30s; once empty you stay in the form and gain Saturation. Sneak or swim to sink through floors.",
+	"badge.poppy_smp_tweaks.shadow.storage.keybind": "Press [%s] to open your shadow storage (9 slots).",
+	"badge.poppy_smp_tweaks.shadow.sun_weakness.details": "Strength and Speed while in direct sunlight."
 }

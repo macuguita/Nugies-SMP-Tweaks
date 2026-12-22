@@ -1,0 +1,27 @@
+{
+	"type": "origins:invisibility",
+	"render_armor": false,
+	"condition": {
+		"type": "origins:in_block",
+		"block_condition": {
+			"type": "origins:light_level",
+			"comparison": "<=",
+			"compare_to": 14
+		}
+	},
+	"name": {
+		"translate": "power.poppy_smp_tweaks.shadow.invisibility.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:phantom_gradient"
+		]
+	},
+	"badges": [
+		{
+			"type": "origins:tooltip",
+			"sprite": "minecraft:textures/mob_effect/invisibility.png",
+			"text": {
+				"translate": "badge.poppy_smp_tweaks.shadow.invisibility.details"
+			}
+		}
+	]
+}

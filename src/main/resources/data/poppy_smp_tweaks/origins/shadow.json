@@ -1,0 +1,21 @@
+{
+	"name": {
+		"translate": "origin.poppy_smp_tweaks.shadow.name",
+		"assembler_core:effects": [
+			"poppy_smp_tweaks:phantom_gradient"
+		]
+	},
+	"powers": [
+		"poppy_smp_tweaks:shadow/invisibility",
+		"poppy_smp_tweaks:shadow/shadow_form",
+		"poppy_smp_tweaks:shadow/storage",
+		"poppy_smp_tweaks:general/twenty_hearts",
+		"poppy_smp_tweaks:shadow/sun_weakness"
+	],
+	"icon": {
+		"id": "minecraft:black_wool"
+	},
+	"order": 27,
+	"impact": 3,
+	"unchoosable": true
+}
