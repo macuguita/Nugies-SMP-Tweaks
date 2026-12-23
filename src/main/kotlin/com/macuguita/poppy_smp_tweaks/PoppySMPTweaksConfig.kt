@@ -1,11 +1,10 @@
 package com.macuguita.poppy_smp_tweaks
 
-import folk.sisby.kaleido.api.WrappedConfig
-import folk.sisby.kaleido.lib.quiltconfig.api.annotations.Comment
+import com.macuguita.assembler_core.api.config.ConfigComment
 
-class PoppySMPTweaksConfig : WrappedConfig() {
-    @Comment("Whether the end portal is enabled")
+class PoppySMPTweaksConfig {
+    @ConfigComment("Whether the end portal is enabled")
     var isEndEnabled: Boolean = false
-    @Comment("Whether the nether portal is enabled")
+    @ConfigComment("Whether the nether portal is enabled")
     var isNetherEnabled: Boolean = false
 }

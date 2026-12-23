@@ -1,6 +1,7 @@
 {
   "required": true,
   "package": "com.macuguita.poppy_smp_tweaks.mixin",
+  "plugin": "com.macuguita.poppy_smp_tweaks.PoppySMPTweaksMixinPlugin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "ChatTypeMixin",
@@ -12,7 +13,8 @@
     "GameEventDispatcherMixin",
     "LivingEntityMixin",
     "NetherPortalBlockMixin",
-    "WardenMixin"
+    "WardenMixin",
+    "compat.crittersandcompanions.PlatformHooksImplMixin"
   ],
   "injectors": {
     "defaultRequire": 1

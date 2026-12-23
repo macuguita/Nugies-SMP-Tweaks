@@ -6,6 +6,7 @@ import com.macuguita.poppy_smp_tweaks.client.mixin.PostChainAccessor
 import com.macuguita.poppy_smp_tweaks.networking.packet.s2c.EchoPulseS2CPacket
 import com.macuguita.poppy_smp_tweaks.networking.packet.s2c.SniffS2CPacket
 import com.macuguita.poppy_smp_tweaks.power.type.EcholocationPowerType
+import com.mojang.blaze3d.pipeline.TextureTarget
 import com.mojang.blaze3d.systems.RenderSystem
 import io.github.apace100.apoli.component.PowerHolderComponent
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents
@@ -62,7 +63,12 @@ object EcholocationRenderer {
 	var active: Boolean = false
 		private set
 
+	/** True while the world is being darkened, so anything that must stay visible has to draw after the shader. */
+	val hidesWorld: Boolean
+		get() = activePower != null && !failed
+
 	private var chain: PostChain? = null
+	private var depthCopy: TextureTarget? = null
 	private var chainWidth = 0
 	private var chainHeight = 0
 	private var failed = false
@@ -147,6 +153,8 @@ object EcholocationRenderer {
 	fun reset() {
 		chain?.close()
 		chain = null
+		depthCopy?.destroyBuffers()
+		depthCopy = null
 		failed = false
 	}
 
@@ -230,11 +238,20 @@ object EcholocationRenderer {
 			}
 		}
 
+		// The chain's final blit clears the main depth buffer; keep it so late draws are still hidden by blocks.
+		val depth = depthCopy ?: TextureTarget(target.width, target.height, true, Minecraft.ON_OSX).also { depthCopy = it }
+		if (depth.width != target.width || depth.height != target.height) {
+			depth.resize(target.width, target.height, Minecraft.ON_OSX)
+		}
+		depth.copyDepthFrom(target)
+
 		RenderSystem.disableBlend()
 		RenderSystem.disableDepthTest()
 		RenderSystem.resetTextureMatrix()
 		chain.process(context.tickCounter().getGameTimeDeltaPartialTick(false))
+		target.copyDepthFrom(depth)
 		target.bindWrite(true)
 		RenderSystem.enableDepthTest()
+		if (power != null) ShowTheLyricsCompat.renderLate(context)
 	}
 }

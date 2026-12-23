@@ -100,7 +100,14 @@ dependencies {
 		exclude(group = "carpet")
 		exclude(group = "net.fabricmc")
 	}
-	include(modApi("folk.sisby:kaleido-config:0.3.3+1.3.2")!!)
+	// Optional at runtime: only needed for the pearl necklace fix.
+	modImplementation("maven.modrinth:critters-and-companions:${providers.gradleProperty("critters_and_companions_version").get()}")
+	// Modrinth's maven has no transitive dependencies, so these are what Critters and Companions needs to run in dev.
+	modLocalRuntime("maven.modrinth:geckolib:${providers.gradleProperty("geckolib_version").get()}")
+	modLocalRuntime("maven.modrinth:architectury-api:${providers.gradleProperty("architectury_version").get()}")
+	modLocalRuntime("maven.modrinth:yacl:${providers.gradleProperty("yacl_version").get()}")
+	modLocalRuntime("maven.modrinth:trinkets:${providers.gradleProperty("trinkets_version").get()}")
+	include(modApi("com.macuguita:assembler-config:1.0.1")!!)
 }
 
 tasks.processResources {

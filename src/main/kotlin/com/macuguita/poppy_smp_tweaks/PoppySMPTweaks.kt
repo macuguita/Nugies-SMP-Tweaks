@@ -1,5 +1,6 @@
 package com.macuguita.poppy_smp_tweaks
 
+import com.macuguita.assembler_core.api.config.AssemblerConfigs
 import com.macuguita.poppy_smp_tweaks.mechanic.GulpTracker
 import com.macuguita.poppy_smp_tweaks.networking.ModPackets
 import com.macuguita.poppy_smp_tweaks.networking.ModPacketsC2S
@@ -8,7 +9,6 @@ import com.macuguita.poppy_smp_tweaks.registry.ModEntityActionTypes
 import com.macuguita.poppy_smp_tweaks.registry.ModEntityConditionTypes
 import com.macuguita.poppy_smp_tweaks.registry.ModItems
 import com.macuguita.poppy_smp_tweaks.registry.ModPowerTypes
-import folk.sisby.kaleido.api.WrappedConfig
 import net.fabricmc.api.ModInitializer
 import net.fabricmc.loader.api.FabricLoader
 import net.minecraft.resources.ResourceLocation
@@ -24,7 +24,7 @@ object PoppySMPTweaks : ModInitializer {
 	val LOGGER: Logger = LoggerFactory.getLogger(MOD_ID)
 	@JvmStatic
 	val CONFIG =
-		WrappedConfig.createToml(FabricLoader.getInstance().configDir, "", MOD_ID, PoppySMPTweaksConfig::class.java)
+		AssemblerConfigs.register(FabricLoader.getInstance().configDir, MOD_ID, ::PoppySMPTweaksConfig).get()
 
 	/** Set by the client entrypoint so server-safe block code can query what the local player holds. */
 	var isClientHoldingItem: (Item) -> Boolean = { false }

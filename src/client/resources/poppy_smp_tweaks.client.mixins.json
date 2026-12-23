@@ -10,7 +10,8 @@
 		"LivingEntityRendererMixin",
     "OwnRiderPickMixin",
 		"MinecraftMixin",
-		"PostChainAccessor"
+		"PostChainAccessor",
+		"ShowTheLyricsMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

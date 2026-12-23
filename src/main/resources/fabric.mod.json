@@ -50,6 +50,7 @@
 		"assembler_core": "*"
 	},
 	"suggests": {
-		"lambdynlights": "*"
+		"lambdynlights": "*",
+		"crittersandcompanions": "*"
 	}
 }
